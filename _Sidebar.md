@@ -6,5 +6,5 @@
     2. [Use Cases](https://github.com/Archi-Lab/fae-team-2/wiki/Use-Cases)
     3. [Domain Model](https://github.com/Archi-Lab/fae-team-2/wiki/Domain-Model)
     4. [Ubiquitious Language](https://github.com/Archi-Lab/fae-team-2/wiki/Ubiquitous-Language)
-    5. [Termin Szenario](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/Termin-Szenario)
+    5. [Termin Szenario](https://github.com/Archi-Lab/fae-team-2/wiki/Termin-Szenario)
     6. [Mono- oder Multirepo?](https://github.com/Archi-Lab/fae-team-2/wiki/Mono-Repository-oder-Multi-Repository)
