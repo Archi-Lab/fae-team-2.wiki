@@ -1,7 +1,8 @@
-1. Nachbereitung von Gastvorträgen
+1. [Home](https://github.com/Archi-Lab/fae-team-2/wiki)
+2. Nachbereitung von Gastvorträgen
     1. [REST beyond the obvious (Oliver Drotbohm)](https://github.com/Archi-Lab/fae-team-2/wiki/REST-beyond-the-obvious-(Oliver-Drotbohm))
     2. [How to scale Monoliths (Ansgar-Brauner)](https://github.com/Archi-Lab/fae-team-2/wiki/How-to-Scale-Monoliths-(Ansgar-Brauner))
-2. Microserviceübergeifende Dokumente
+3. Microserviceübergeifende Dokumente
     1. [Decision Log](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log)
     2. [Use Cases](https://github.com/Archi-Lab/fae-team-2/wiki/Use-Cases)
     3. [Domain Model](https://github.com/Archi-Lab/fae-team-2/wiki/Domain-Model)
