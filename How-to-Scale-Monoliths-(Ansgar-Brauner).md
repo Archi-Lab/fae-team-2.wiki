@@ -24,14 +24,14 @@ Für das Verständnis des Teamscopes kann es wertvoll sein, sich der Klassifizer
 
 Um die Entwickler erfolgreich zu lenken, greift man auf folgende dreischichtige Leit-Struktur zurück:
 Dem gesamten Entwicklungsprozess übergeordnet stehen die oben erläuterten Designziele **Vertikale Grenzen** und **Dezentralisierung**. 
-Darunter reihen sich eine Reihe von zentralen Architekturprinzipien ein: **Autonomie**, **Automatisierung**, **Technische Kommunikation** und **Richtlinien**. Diese zentralen Architekturprinzipienim Folgenden kurz umrissen, da sie auch für unser Projekt Relevanz zeigen:
+Darunter reihen sich eine Reihe von zentralen Architekturprinzipien ein: **Autonomie**, **Automatisierung**, **Technische Kommunikation** und **Richtlinien**. Diese zentralen Architekturprinzipien sind im Folgenden kurz umrissen, da sie auch für unser Projekt Relevanz zeigen:
 
 ### Autonomie 
 1. Unabhängiges Deployen: Die Microservices sollen unabhängig deploybar sein, aber die Unabhängigkeit kann auch zu weit getrieben werden. Nicht jedes Team kann einfach komplett selbstständig tun und lassen was es möchte.
 2. Fehler isolieren
 3. Implementierungsdetails von Microservices nicht offenbaren
-4. Data Storage: Keine gemeinsame DAtenbank, jeder Service greift auf eigene DB-Strukturen und -technologien zurück.
-Hierausergeben sich auch Herausforderungen:
+4. Data Storage: Keine gemeinsame Datenbank, jeder Service greift auf eigene DB-Strukturen und -technologien zurück.
+Hieraus ergeben sich auch Herausforderungen:
 1. _Autonomous Teams_: Bei neuen Features muss der _Scope_ ggf. verringert werden, da hier in den einzelnen Teamkontexten gedacht werden muss
 2. _Data-integration Pattern_: Service-Verhalten muss an die vorliegenden Daten angepasst werden
 3. _Evolving Implementations_: Bei Implementierung neuer Technologien werden iterativ Verbesserungsvorschläge kommuniziert. Ein Pionierteam fängt an und hält Learnings für das nächste Team fest, was wiederum selber weitere Learnigns ergänzt und kommuniziert. 
