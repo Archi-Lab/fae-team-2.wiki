@@ -2,7 +2,10 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 
 ## 30.11.2018
 ### Kalender
-* Der Zugriff auf den Kalender hat sich als schwierig gestaltet, da es sich dabei um eine Elements Collection innerhalb eines Aggregats und keine Entity handelt. Es wird ein Kalender Value Objekt erstellt, dass die Kalendereinträge verwaltet
+* Problemstellung: Es soll verhindert werden, dass der gesamte Kalender mit all seinen Einträgen verschickt werden muss. Dafür haben wir zwei Lösungen in Betracht gezogen:
+    * Eine Projection, die den Kalender beim Zugriff auf die DVP zugänglich macht. Dafür haben wir uns entschieden.
+    * Eine eigene Entität für Kalender und Kalendereinträge einpflegen.
+* Es wird ein Kalender Value Objekt erstellt, dass die Kalendereinträge verwaltet
 ### Klassifizierung der Subdomäne
 * Entsprechend dem Vortrag Ansgar Brauners sehen wir die Subdomäne _Dementiell Veränderter_ zwischen generic und supportive domain.
 
