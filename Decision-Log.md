@@ -1,4 +1,12 @@
 In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen, die wir getroffen haben, dokumentiert.
+
+## 30.11.2018
+## Implementierung des Kalenders als Projection
+* Der Zugriff auf den Kalender hat sich als schwierig gestaltet, da es sich dabei um ein Value Object innerhalb eines Aggregats und keine Entity handelt.
+* Um das Problem zu lösen greifen wir auf eine Projection zurück.
+## Klassifizierung der Subdomäne
+* Entsprechend dem Vortrag Ansgar Brauners sehen wir die Subdomäne _Dementiell Veränderter_ zwischen generic und supportive domain.
+
 ## 16.11.2018
 ### Use Cases
 * _Ereignisprotokoll einsehen_ hinzugefügt
