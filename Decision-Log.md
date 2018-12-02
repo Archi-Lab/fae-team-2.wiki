@@ -1,14 +1,29 @@
 In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen, die wir getroffen haben, dokumentiert.
-
+## 07.12.2018
+### 5. Iteration: Context Map
+* Fähigkeiten entfernt (_Yagni: You aren't gonna need it_)
+* Bewegungsprofil entfernt, da durch einen anderen Microservice sinnvoller abgebildet
+* Aus der Diskussion während der Veranstalltung:
+    * Kalender wird zu einem eigenen Microservice
+    * Es wird zwei Aggregate im Kalender Microservice geben. Zum einen mit dem Aggregate Root _Kalendereintrag_, zum anderen _Kalender_
+    * Die AsIs verwalten Kalender und Kalendereinträge, die jeweils eine DVP betreffen
+    * Begründung: Der Kalender hat mehr Funktionalität, als mit Value Objects und Entities innerhalb eines Aggregates sinnvoll abzubilden ist. Die offensichtliche fachliche Trennung von Kalender und DVP wird hierdurch dargestellt. Außerdem werden die APIs kleiner und übersichtlicher.
+* Das Aggregat Kalender:
+    * hat _Name_ und _Zeitzone_ als Value Objects
+    * Name dient der eindeutigen Benennung des Kalenders, da eine DVP mehrere Kalender haben kann
+* Das Aggregat Kalendereintrag:
+    * hat _Ort_, _Datum_ und _Titel_ als Value Objects
 ## 30.11.2018
 ### Kalender
 * Problemstellung: Es soll verhindert werden, dass der gesamte Kalender mit all seinen Einträgen verschickt werden muss. Dafür haben wir zwei Lösungen in Betracht gezogen:
-    * Eine Projection, die den Kalender beim Zugriff auf die DVP zugänglich macht. Dafür haben wir uns entschieden.
+    * Eine Projection, die den Kalender beim Zugriff auf die DVP zugänglich macht.
     * Eine eigene Entität für Kalender und Kalendereinträge einpflegen.
 * Es wird ein Kalender Value Objekt erstellt, dass die Kalendereinträge verwaltet
+* Wir würden die Wahl in der Veranstaltung nochmal zur Diskussion stellen.
 ### Klassifizierung der Subdomäne
 * Entsprechend dem Vortrag Ansgar Brauners sehen wir die Subdomäne _Dementiell Veränderter_ zwischen generic und supportive domain.
-
+### 4. Iteration: Contextmap
+* Die Kalendereinträge sind nun nicht mehr ein Ansammlung von value objects der DVP, sondern gehören nun zu einem neuen value object "Kalender"
 ## 16.11.2018
 ### Use Cases
 * _Ereignisprotokoll einsehen_ hinzugefügt
