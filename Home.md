@@ -10,3 +10,9 @@
 
 ## Domänenbeschreibung
 Zu unserer Domäne gehört zentral die Demenziell Veränderte Person (_kurz "DVP", siehe Ubiquitous Language_) mitsamt zugehörigen Services. Dies schließt auch die Pflege der Befugnisse und Fähigkeiten der DVP ein. Darüber hinaus zählt auch die assozierte Instanz (_kurz "AsI", siehe Ubiquitous Language_) zu unserer Domäne. Zu den AsIs zählen sowohl Bezugspersonen wie Pfleger und Angehörige als auch der mit Administrationsbefugnissen ausgestattete Hauptverantwortliche. Auch der Kalender gehört zu der Subdomäne unseres Teams.
+
+## Microservices
+Wir verwalten die folgenden Microservices:
+* [Assoziierte Instanz](https://github.com/Archi-Lab/fae-team-2-assoziierte-instanz/wiki)
+* [Dementiell veränderte Person](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki)
+* [Kalender](https://github.com/Archi-Lab/fae-team-2-kalendar/wiki)
