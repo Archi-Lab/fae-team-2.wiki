@@ -6,6 +6,7 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 * Ereignisse werden von uns über _Events_ behandelt (DVP greift bei Microservice BeN ab), weshalb es hier keinen POST mehr gibt. 
 * Außerdem wird es keinen PUT auf _Bild_ und _Einwilligung_ geben, da dies Value Objects sind. Diese müssen ersetzt (DELETE + POST), anstatt aktualisiert (PUT) zu werden.
 * Die beiden anderen Microservices der DVP Subdomain, AsI und Kalender, erhalten nun eigene REST APIs
+* Es gibt keine _create_ oder _edit_ methoden mehr (natürlich trotzdem weiterhin _store_ und _update_)
 ### 5. Iteration: Context Map
 * Fähigkeiten entfernt (_Yagni: You aren't gonna need it_)
 * Bewegungsprofil entfernt, da durch einen anderen Microservice sinnvoller abgebildet
