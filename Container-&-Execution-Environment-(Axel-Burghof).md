@@ -4,7 +4,7 @@
 Der Hauptunterschied von Containern zu virtuellen Maschinen ist, dass nur ein Prozessbaum beschrieben wird und kein komplettes Betriebssystem. Dadurch kann ein schnelles Start/Stop Verhalten erreicht werden.
 Es können also viele kleine containerisierte Anwendungen auf einer Maschine und einem Betriebssystem betrieben werden. 
 
-Aufbau von Docker:
+Elemente von Docker:
 * dockerfile: Datei, die die Umgebung definiert (Ausführungsumgebung, Speicherbereich, Dateiformat,...)
 * image: Datei, bei deren Ausführung ein docker container entsteht. Auch in Produktionsumgebungen einsetzbar, wenn sorgsam spezifiziert.
 * name spaces: Ermöglicht die Einschränkung von sichtbaren Objekten bzw. dem Zugriff auf Systemressourcen für Prozesse .
