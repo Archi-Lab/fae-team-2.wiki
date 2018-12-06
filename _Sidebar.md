@@ -11,3 +11,4 @@ Burghof)](https://github.com/Archi-Lab/fae-team-2/wiki/Container-&-Execution-Env
     4. [Ubiquitious Language](https://github.com/Archi-Lab/fae-team-2/wiki/Ubiquitous-Language)
     5. [Termin Szenario](https://github.com/Archi-Lab/fae-team-2/wiki/Termin-Szenario)
     6. [Mono- oder Multirepo?](https://github.com/Archi-Lab/fae-team-2/wiki/Mono-Repository-oder-Multi-Repository)
+    7. [Containeraufteilung](https://github.com/Archi-Lab/fae-team-2/wiki/Containeraufteilung)
