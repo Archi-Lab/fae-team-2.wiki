@@ -5,7 +5,7 @@ Der Hauptunterschied von Containern zu virtuellen Maschinen ist, dass nur ein Pr
 Es können also viele kleine containerisierte Anwendungen auf einer Maschine und einem Betriebssystem betrieben werden. 
 
 Elemente von Docker:
-* dockerfile: Datei, die die Umgebung definiert (Ausführungsumgebung, Speicherbereich, Dateiformat,...)
+* dockerfile: Datei, die die Umgebung definiert
 * image: Datei, bei deren Ausführung ein docker container entsteht. Auch in Produktionsumgebungen einsetzbar, wenn sorgsam spezifiziert.
 * name spaces: Ermöglicht die Einschränkung von sichtbaren Objekten bzw. dem Zugriff auf Systemressourcen für Prozesse .
 * union file system: Virtuelles Dateisystem, mit dem mehrere Images übereinander gelegt werden können.
