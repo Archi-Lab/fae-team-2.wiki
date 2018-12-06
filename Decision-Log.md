@@ -2,7 +2,7 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 ## 07.12.2018
 ### 2. Iteration: REST API 
 * Angepasst auf der Basis der Entscheidung, den Kalender in einem eigenen Microservice zu aggregieren, musste die REST API des Microservice DVP ebenfalls angepasst werden. 
-* Die Fähigkeiten des MS DVP wurden entfernt (Yagni). Außerdem das Bewegungsprofil, weil diese Funktionalität von einem anderen Microservice sinnvoller abgebildet werden kann. 
+* Die Fähigkeiten des Microservice DVP wurden entfernt (Yagni). Außerdem das Bewegungsprofil, weil diese Funktionalität von einem anderen Microservice sinnvoller abgebildet werden kann. 
 * Ereignisse werden von uns über _Events_ behandelt (DVP greift diese bei Microservice BeN ab), weshalb es hier keinen POST mehr gibt. 
 * Außerdem wird es keinen PUT auf _Bild_ und _Einwilligung_ geben, da dies Value Objects sind. Diese müssen nur ersetzt (DELETE + POST), anstatt aktualisiert (PUT) zu werden.
 * Die beiden anderen Microservices der DVP Subdomain, AsI und Kalender, erhalten nun eigene REST APIs.
@@ -13,8 +13,11 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 * Aus der Diskussion während der Veranstalltung:
     * Kalender wird zu einem eigenen Microservice
     * Es wird zwei Aggregate im Kalender Microservice geben. Zum einen mit dem Aggregate Root _Kalendereintrag_, zum anderen _Kalender_
-    * Die AsIs verwalten Kalender und Kalendereinträge, die jeweils eine DVP betreffen
-    * Begründung: Der Kalender hat mehr Funktionalität, als mit Value Objects und Entities innerhalb eines Aggregates sinnvoll abzubilden ist. Die offensichtliche fachliche Trennung von Kalender und DVP wird hierdurch dargestellt. Außerdem werden die APIs kleiner und übersichtlicher.
+    * Jede AsI die einer DVP zugeordnet ist, kann den Kalender dieser zugeordneten DVP verwalten. 
+    * Eine DVP kann mehrere Kalender haben und ein Kalender kann nur zu einer DVP gehören.
+    * Ein Kalender kann mehrere Kalendereinträge haben und ein Kalendereintrag kann nur zu einem Kalender gehören.
+    * Zuerst wurde angedacht, dass Kalendereinträge mehreren DVPs und mehreren Kalendern zugeordnet sind. Dieses Konzept erfordert allerdings einen großen Aufwand hinsichtlich der Rechteverwaltung (Welche AsI darf welchen Eintrag bearbeiten? Wie werden DVPs zu Einträgen hinzugefügt, etc.), die unserer Ansicht nach nicht mehr der Idee eines MVPs entspricht. 
+    * Begründung für den Microservice Kalender: Der Kalender hat mehr Funktionalität, als mit Value Objects und Entities innerhalb eines Aggregates sinnvoll abzubilden ist. Die offensichtliche fachliche Trennung von Kalender und DVP wird hierdurch dargestellt. Außerdem werden die APIs kleiner und übersichtlicher.
 * Das Aggregat Kalender:
     * hat _Name_ und _Zeitzone_ als Value Objects
     * Name dient der eindeutigen Benennung des Kalenders, da eine DVP mehrere Kalender haben kann
