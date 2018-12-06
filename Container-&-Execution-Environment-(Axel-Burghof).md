@@ -21,9 +21,6 @@ Für die Automatisierung wird eine CI/CD Pipeline verwendet, die definiert wie d
 Die Verwendung von Pipelines und Docker, um beispielsweise Versionskonflikten zu entgehen (Es muss nur das Image auf dem Server gebaut werden). 
 Daher sollen die Docker Images in der Entwicklung, beim Testen und in der Ausführung dieselben sein.
 
-## CI/CD Pipeline
-mit entsprechenden Tools (z.b. jenkins) kann der Code auf einer Integration gebaut werden. Dort ist Integrationstesting durchzuführen, bevor es zu einer manuellen abnahme kommt. Anschließend erfolgt ein Kundentest, an dessen Ende bei Zufriedenheit der Kunden die externe Abnahme steht. Es kommt zum Release.
-
 ## Orchestration & Service Discorvery
 
 Mehrere Services an einem Stück zu betreiben ist eine automatisierte Skalierung notwendig. 
