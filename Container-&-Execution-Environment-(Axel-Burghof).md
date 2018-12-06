@@ -6,8 +6,8 @@ Es können also viele kleine containerisierte Anwendungen auf einer Maschine und
 
 Elemente von Docker:
 * dockerfile: Datei, die die Umgebung definiert
-* image: Datei, bei deren Ausführung ein docker container entsteht. Auch in Produktionsumgebungen einsetzbar, wenn sorgsam spezifiziert.
-* name spaces: Ermöglicht die Einschränkung von sichtbaren Objekten bzw. dem Zugriff auf Systemressourcen für Prozesse .
+* image: Datei, bei deren Ausführung ein Docker Container entsteht. Auch in Produktionsumgebungen einsetzbar, wenn sorgsam spezifiziert.
+* name spaces: Ermöglicht die Einschränkung von sichtbaren Objekten bzw. dem Zugriff auf Systemressourcen für Prozesse.
 * union file system: Virtuelles Dateisystem, mit dem mehrere Images übereinander gelegt werden können.
 * control groups: dienen dazu Speicher/Rechenleistung/Netzressourcen zu begrenzen 
 
@@ -15,7 +15,7 @@ Ein Vorteil ist, dass Images für verschiedene Anwendungen (bspw. mongoDB, postg
 Es ist in unserem Projekt sinnvoll eine Containerlösung zu verwenden.
 
 ## DevOps
-DevOps verbindet die Entwicklung und IT-Operations. Dabei wird ein iteratives Modell verfolgt, das aus Plan, Build, CI, Deploy, Operate und Continious Feedback besteht. 
+DevOps verbindet die Entwicklung und IT-Operations. Dabei wird ein iterativ-inkrementelles Modell verfolgt, das aus Plan, Build, CI, Deploy, Operate und Continious Feedback besteht. 
 CI beschreibt eine häufige Integrierung der Arbeit der Entwickler, die durch einen automatisierten Build verifiziert wird.
 Für die Automatisierung wird eine CI/CD Pipeline verwendet, die definiert wie die CI/CD abläuft.
 Es können Pipelines und Docker verwendet werden, um beispielsweise Versionskonflikten zu entgehen (Es muss nur das Image auf dem Server gebaut werden). 
@@ -23,8 +23,8 @@ Daher sollen die Docker Images in der Entwicklung, beim Testen und in der Ausfü
 
 ## Orchestration & Service Discorvery
 
-Mehrere Services an einem Stück zu betreiben ist eine automatisierte Skalierung notwendig. 
-Dafür bieten sich Technologien zur Orchestrierung, wie Docker Compose oder Kubernetes an. Kubernetes hat hier im Vergleich zu Docker den Vorteil, dass es unabhängig von Technologien und Anbietern nutzbar ist. Außerdem hinkt die Entwicklung von Docker Swarm der von Kubernetes hinterher und bewegt sich in die Richtung von Kubernetes.
+Um mehrere Services an einem Stück zu betreiben ist eine automatisierte Skalierung notwendig. 
+Dafür bieten sich Technologien zur Orchestrierung, wie Docker Swarm oder Kubernetes an. Kubernetes hat hier im Vergleich zu Docker den Vorteil, dass es unabhängig von Technologien und Anbietern nutzbar ist. Außerdem hinkt die Entwicklung von Docker Swarm der von Kubernetes hinterher und bewegt sich in die Richtung von Kubernetes.
 
 Es ist allerdings unwahrscheinlich, dass Container Orchestrierung im Rahmen des Projektes relevant wird.
 
