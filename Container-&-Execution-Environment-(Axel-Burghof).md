@@ -1,6 +1,6 @@
 # Workshop
 ## Infrastruktur im Allgemeinen
-Infrastruktur lässt sich in drei Schichten unterteilen. Im Zentrum steht Hardware-Infrastruktur wie Netzwerkbandbreite, Betriebssysteme, CPU/Memory. Diese Schicht wird von der Software-Infrastruktur umschlossen, die wiederum Software Stacks, Konfiguration, Sicherheit, Netzwerke und Monitoring/Alerting umfasst. Die äußerste Schicht wird durch die Operations Services dargestellt. Zu diesen zählen u.A. Provisioning, Change Management, Patchmanagament und Support.
+Infrastruktur lässt sich in drei Schichten unterteilen. Im Zentrum steht _Hardware-Infrastruktur_ wie Netzwerkbandbreite, Betriebssysteme und CPU/Memory. Diese Schicht wird von der _Software-Infrastruktur_ umschlossen, die wiederum Software Stacks, Konfiguration, Sicherheit, Netzwerke und Monitoring/Alerting umfasst. Die äußerste Schicht wird durch die _Operations Services_ dargestellt. Zu diesen zählen u.A. Provisioning, Change Management, Patchmanagament und Support.
 
 Im Laufe der Zeit wurden immer wieder neue Wege gefunden, um Infrastruktur zu realisieren:
 * bare metal 
@@ -8,14 +8,14 @@ Im Laufe der Zeit wurden immer wieder neue Wege gefunden, um Infrastruktur zu re
 * Platform as a service PaaS, Software as a service SaaS, Infrastructure as a Service Iaas 
 * virtual private / hybrid cloud 
 * container 
-* orchestrated clusters (automatisierte verwaltung mehrerer container clusters)
-Für unser Projekt sinnvoll ist eine Container-Lösung. Sie verbindet die Abgeschlossenheit einer virtuellen Machine mit schnellem Start/Stop-Verhalten. Der Unterschied zur Virtuellen Machine: es geht darum einen Prozessbaum zu beschreiben, nicht ein komplettes Betriebssystem. Auf Orchestrated Clusters zurückzugreifen würde die Anforderungen übersteigen, die wir an unsere Infrastruktur stellen.
+* orchestrated clusters (automatisierte Verwaltung mehrerer Container Cluster)
+Für unser Projekt ist eine Container-Lösung sinnvoll. Sie verbindet die Abgeschlossenheit einer virtuellen Machine mit schnellem Start/Stop-Verhalten. Der Unterschied zur Virtuellen Machine: es geht darum einen Prozessbaum zu beschreiben, nicht ein komplettes Betriebssystem. Auf Orchestrated Clusters zurückzugreifen würde die Anforderungen übersteigen, die wir an unsere Infrastruktur stellen.
 
-## docker / containers
-* docker: viele kleine containerisierte Anwendungen können auf einer maschine und einem Betriebssystem betrieben werden. (Schnell, da dann nicht wie bei einer VM immer separierte betriebssysteme hochgefahren werden müssen.)
+## Docker / Container
+* docker: viele kleine containerisierte Anwendungen können auf einer Maschine und einem Betriebssystem betrieben werden. (Schnell, da dann nicht wie bei einer VM immer separierte Betriebssysteme hochgefahren werden müssen.)
 * name spaces: Hiermit lassen sich die Sichten der Prozesse einschränken, wo gewünscht
 * union file system: Virtuelles Dateisystem, mit dem mehrere Dockerimages übereinander gelegt werden können.
-* control groups: dienen dazu speicher/rechenleistung/netzressourcen zubegrenzen 
+* control groups: dienen dazu speicher/rechenleistung/netzressourcen zu begrenzen 
 * dockerfile: Datei, die die Informationen enthält mit denen ein Image gebaut werden kann. 
 * image: Datei, bei deren Ausführung ein docker container entsteht. Auch in Produktionsumgebungen einsetzbar, wenn sorgsam spezifiziert.
 
