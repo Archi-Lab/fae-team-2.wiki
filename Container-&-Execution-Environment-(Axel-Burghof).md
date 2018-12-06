@@ -18,7 +18,7 @@ Es ist in unserem Projekt sinnvoll eine Containerlösung zu verwenden.
 DevOps verbindet die Entwicklung und IT-Operations. Dabei wird ein iteratives Modell verfolgt, das aus Plan, Build, CI, Deploy, Operate und Continious Feedback besteht. 
 CI beschreibt eine häufige Integrierung der Arbeit der Entwickler, die durch einen automatisierten Build verifiziert wird.
 Für die Automatisierung wird eine CI/CD Pipeline verwendet, die definiert wie die CI/CD abläuft.
-Die Verwendung von Pipelines und Docker, um beispielsweise Versionskonflikten zu entgehen (Es muss nur das Image auf dem Server gebaut werden). 
+Es können Pipelines und Docker verwendet werden, um beispielsweise Versionskonflikten zu entgehen (Es muss nur das Image auf dem Server gebaut werden). 
 Daher sollen die Docker Images in der Entwicklung, beim Testen und in der Ausführung dieselben sein.
 
 ## Orchestration & Service Discorvery
