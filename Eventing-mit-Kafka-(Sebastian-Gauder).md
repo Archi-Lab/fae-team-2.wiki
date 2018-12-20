@@ -1,10 +1,9 @@
-## Probleme rest-only Architekturen:
-Wiederstandsfähigkeit gegenüber einzelnen Service-Ausfällen gering (Lack of Resilience),
-Performanzverlust durch Antwortzeiten
+## Probleme bei REST-only Architekturen:
+Wiederstandsfähigkeit gegenüber einzelnen Service-Ausfällen ist gering (Lack of Resilience) und es existiert ein Performanzverlust durch Antwortzeiten.
 
 ## Grundlegendes
 * Ziel des Eventings: 
-providing services with data asynchron und performant
+Es Services ermöglichen sich asynchron und performant mit Daten zu versorgen, bevor sie in einem Request benötigt werden.
 * Ein Event betrifft genau: 
     * 1 domain entity
     * 1 state change
@@ -12,7 +11,7 @@ providing services with data asynchron und performant
     * Event-ID, 
     * Key (Welche Entität ist betroffen?), 
     * Version, 
-    * Time (when did it occur), 
+    * Time (when did it occur?), 
     * Type (Kind of action that happened), 
     * Payload (Details): Hier gesamte Entities versenden.
 
@@ -25,6 +24,7 @@ providing services with data asynchron und performant
 * Write operations: Events können nur GET-Operations ersetzen
 * Clientkommunikation benötigt HTTP/REST
 * Zeitkritischer Datenfluss: Hier kann eventual consistency problematisch sein, d.h. REST ggf. sinnvoller
+* Daumenregel: "Bei schnellen UI Interaktionen, sollte man sich nicht auf Events verlassen."
 
 ## Implementierung: Kafka
 
@@ -34,12 +34,13 @@ providing services with data asynchron und performant
     * Alle producer müssen events reproduzieren könnten, z.b. wenn kafka abgestürzt ist und wieder gestartet wurde.
     * Eigentliche Herausforderung: So implementieren, dass wirklich keinerlei Nachrichten verloren gehen
 * consumer
-    * Nachichten idem-potent verarbeiten (wenn also ein Event 2 mal ankommt, muss nach dem 2. event die Applikation im gleichen Zustand sein wie nach dem 1. )
+    * Nachrichten idem-potent verarbeiten (wenn also ein Event 2 mal ankommt, muss nach dem 2. event die Applikation im gleichen Zustand sein wie nach dem 1. )
     * blue/green deployments: Consumer wird nur nach einem succesfull processing des events verantwortlich dieses zu committen
     * Error Repository anstatt Error Log, so dass Fehlermeldungen gut wiederbeschafft werden können. 
 * stream
 * connect
     * Ähnelt der Interaktion mit Datenbanken
+    * Ist sinnvoll für DB Replikation, wäre für REWE sogar besser geeinget
 
 ## Weitere Hinweise
 
