@@ -1,5 +1,5 @@
 1. [Home](https://github.com/Archi-Lab/fae-team-2/wiki)
-2. Nachbereitung von Gastvorträgen
+2. Nachbereitung von Gastvorträgen & Workshhops
     1. [REST beyond the obvious (Oliver Drotbohm)](https://github.com/Archi-Lab/fae-team-2/wiki/REST-beyond-the-obvious-(Oliver-Drotbohm))
     2. [How to scale Monoliths (Ansgar-Brauner)](https://github.com/Archi-Lab/fae-team-2/wiki/How-to-Scale-Monoliths-(Ansgar-Brauner))
     3. [Container & Execution Environment (Axel
