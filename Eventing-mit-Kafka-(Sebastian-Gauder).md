@@ -1,5 +1,5 @@
 ## Probleme rest-only Architekturen:
-Wiederstandsfähigkeit gegenüber einzelnen Service-Ausfällen gering (Lack of Resilience) 
+Wiederstandsfähigkeit gegenüber einzelnen Service-Ausfällen gering (Lack of Resilience),
 Performanzverlust durch Antwortzeiten
 
 ## Grundlegendes
