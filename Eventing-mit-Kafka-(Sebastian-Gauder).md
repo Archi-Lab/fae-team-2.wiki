@@ -2,10 +2,10 @@
 Wiederstandsfähigkeit gegenüber einzelnen Service-Ausfällen gering (Lack of Resilience) 
 Performanzverlust durch Antwortzeiten
 
-goal of eventing: 
+## Grundlegendes
+* Ziel des Eventings: 
 providing services with data asynchron und performant
-
-an event conceirns: 
+* an event conceirns: 
 one domain entity
 one state change
 
