@@ -6,43 +6,43 @@ Performanzverlust durch Antwortzeiten
 * Ziel des Eventings: 
 providing services with data asynchron und performant
 * Ein Event betrifft genau: 
-1 domain entity
-1 state change
+    * 1 domain entity
+    * 1 state change
+* Ein Event enthält:
+    * Event-ID, 
+    * Key (Welche Entität ist betroffen?), 
+    * Version, 
+    * Time (when did it occur), 
+    * Type (Kind of action that happened), 
+    * Payload (Details): Hier gesamte Entities versenden.
 
-Event-Technik: ID, Key (which entitiy is affected), Version, Time (when did it occur), Type (Kind of action that happened), Payload (Details) -> entire entities, not deltas
+## Regeln
+* Events müssen selfcontained sein (nicht mit einem nachgezogenen Rest-Aufruf)
+* Transaktionale Vollständigkeit: Man darf kein Folge-Event benötigen, um wieder in einen konsistenten Systemzustand zu gelangen
+* "Only true facts must be published / committed" (z.b. ERST in DB speichern, dann Event über Datenpersistierung abschicken. Andersherum wäre ein Verstoß gegen diese Regel.)
 
-Regeln:
-Events müssen selfcontained sein (nicht mit einem nachgezogenen Rest-Aufruf)
-Transaktionale Vollständigkeit: man darf kein Folge-Event benötigen, um wieder in einen konsistenten Systemzustand zu gelangen
-Only true facts must be published / committed (z.b. ERST in DB speichern, dann Event über Datenpersistierung abschicken nicht anders rum.)
+## Gründe auf Events zu verzichten:
+* Write operations: Events können nur GET-Operations ersetzen
+* Clientkommunikation benötigt HTTP/REST
+* Zeitkritischer Datenfluss: Hier kann eventual consistency problematisch sein, d.h. REST ggf. sinnvoller
 
-Gründe nicht auf EVENTS zurückgreifen:
-Write operations: Events können nur GET-Operations ersetzen
-Clientkommunikation benötigt HTTP/REST
-Zeitkritischer Datenfluss: Hier kann eventual consistency problematisch sein, d.h. REST ggf. sinnvoller
+## Implementierung: Kafka
 
-Implementierung: Kafka
+### 4 Typen von Kafka-APIs liegen vor: 
+* producer 
+    * Nur EIN Context produziert ein Topic. 
+    * Alle producer müssen events reproduzieren könnten, z.b. wenn kafka abgestürzt ist und wieder gestartet wurde.
+    * Eigentliche Herausforderung: So implementieren, dass wirklich keinerlei Nachrichten verloren gehen
+* consumer
+    * Nachichten idem-potent verarbeiten (wenn also ein Event 2 mal ankommt, muss nach dem 2. event die Applikation im gleichen Zustand sein wie nach dem 1. )
+    * blue/green deployments: Consumer wird nur nach einem succesfull processing des events verantwortlich dieses zu committen
+    * Error Repository anstatt Error Log, so dass Fehlermeldungen gut wiederbeschafft werden können. 
+* stream
+* connect
+    * Ähnelt der Interaktion mit Datenbanken
 
-4 Kafka-APIs: 
-producer
-Nur EIN Context produziert ein Topic
-alle producer müssen events reproduzieren könnten, z.b. wenn kafka gestorben ist und wieder gestartet wurde
-Eigentliche Herausforderung: So implementieren, dass wirklich keinerlei Nachrichten verloren gehen
-consumer
-Nachichten idem-potent verarbeiten (wenn also ein Event 2 mal ankommt, muss nach dem 2. event die Applikation im gleichen Zustand sein wie nach dem 1. )
-blue/green deployments: 
-Consumer wird nur nach einem succesfull processing des events verantwortlich dieses zu committen
-Error Repository anstatt error log, so dass fehlermeldungen gut retrievet werden können. 
-stream
-connect
-kapselt kafka teil weg und ist mehr in der interaktion wie mit datenbanken
+## Weitere Hinweise
 
-Zookeper: Manager von Kafka
-Kafka-Cluster
-
-Logging: Nur die most recent version eines events 
-
-In den REST-APIS: immer vollständig, es gibt immer GET-Schnittstellen um Daten abzuholen, auch wenn man sich ggf. an manchdne Stellen lieber auf Events verlässt. REST muss als Fallback vorhanden sein.
-Consumer driven: Consumer entscheidet dann selbst ob er Informationen als Event oder REST abholen möchte
-
-git.io/vA2MY Kafka-Repo
+* Logging: Nur die most recent version eines events 
+* In den REST-APIs: REST-APIs müssen trotz Eventing immer vollständig sein, es gibt immer GET-Schnittstellen um Daten abzuholen, auch wenn man an manchen Stellen bevorzugt auf Events zurückgreift. REST muss also als Fallback vorhanden sein.
+* Consumer driven: Consumer entscheidet dann selbst ob er Informationen als Event oder REST abholen möchte
