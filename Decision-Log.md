@@ -1,5 +1,6 @@
 In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen, die wir getroffen haben, dokumentiert.
 ## 21.12.2018
+* Im Workshop wurde aufgezeigt, dass die Ereignishistorie keinen ausreichend wichtigen Usecase hat, um sie zu behalten.
 * Als zu verwendende DB-Technologie haben wir uns für Postgres entschieden. Die Postgres-DBs werden dabei in eigenen Containern deployed.
 * Eventing beim Microservice Kalender:  Wir veröffentlichen den gesamten Kalender einer Person als Topic, nicht nur Ausschnitte aus diesem oder einzelne Kalendereinträge. Wir gehen nämlich davon aus, dass der Kalender selbst in Extremfällen nicht so groß wird, dass das Probleme darstellt. 
 ## 07.12.2018
