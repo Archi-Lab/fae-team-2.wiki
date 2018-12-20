@@ -4,7 +4,7 @@
     2. [How to scale Monoliths (Ansgar-Brauner)](https://github.com/Archi-Lab/fae-team-2/wiki/How-to-Scale-Monoliths-(Ansgar-Brauner))
     3. [Container & Execution Environment (Axel
 Burghof)](https://github.com/Archi-Lab/fae-team-2/wiki/Container-&-Execution-Environment-(Axel-Burghof))
-    4. [Eventing mit Kafka(Sebastian Gauder)](https://github.com/Archi-Lab/fae-team-2/wiki/Eventing-mit-Kafka(Sebastian Gauder))
+    4. [Eventing mit Kafka(Sebastian Gauder)](https://github.com/Archi-Lab/fae-team-2/wiki/Eventing-mit-Kafka-(Sebastian Gauder))
     5. [Workshop mit Studenten der sozialen Arbeit](https://github.com/Archi-Lab/fae-team-2/wiki/workshop-soziale-arbeit)
 3. Microserviceübergeifende Dokumente
     1. [Decision Log](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log)
