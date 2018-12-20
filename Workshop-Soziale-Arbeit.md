@@ -4,7 +4,6 @@ Im Folgenden werden die im Workshop gewonnenen Erkenntnisse aufgeführt, die uns
 
 * Rechtliche Rahmenbedingungen einhalten: 
     * Eine Einwilligung erteilt entweder der Rechtliche Vertreter einer DVP, oder die DVP selbst
-    * Früh genug die Einwilligung von der DVP holen
     * Einwilligung muss jedes Feature im einzelnen abdecken
     * Einwilligung muss jede BP beinhalten, mit Berechtigungen
 
