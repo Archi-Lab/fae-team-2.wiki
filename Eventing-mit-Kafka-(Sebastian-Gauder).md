@@ -5,9 +5,9 @@ Performanzverlust durch Antwortzeiten
 ## Grundlegendes
 * Ziel des Eventings: 
 providing services with data asynchron und performant
-* an event conceirns: 
-one domain entity
-one state change
+* Ein Event betrifft genau: 
+1 domain entity
+1 state change
 
 Event-Technik: ID, Key (which entitiy is affected), Version, Time (when did it occur), Type (Kind of action that happened), Payload (Details) -> entire entities, not deltas
 
