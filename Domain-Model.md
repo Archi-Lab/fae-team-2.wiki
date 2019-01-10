@@ -1,8 +1,11 @@
-# Version 7 (aktueller Stand)
+# Version 8 (aktueller Stand)
+![subdomain_v08](https://github.com/Archi-Lab/fae-team-2/wiki/ressources/Subdomains_v08.png)
+
+# Version 7
 ![subdomain_v07](https://i.imgur.com/1NYpujc.png)
 [Dokumentation der Entscheidungen](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log#6-iteration-context-map)
 
-# Version 6 (Aktueller Stand)
+# Version 6
 ![subdomain_v06](https://github.com/Archi-Lab/fae-team-2/wiki/ressources/Subdomains_v06.png)
 [Dokumentation der Entscheidungen](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log#5-iteration-context-map)
 
