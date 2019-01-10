@@ -1,7 +1,13 @@
-## Wieso Micro Frontends
+# Wieso Micro Frontends?
+Gleiche Gründe wie für MS:
 * Teamgröße
 * Skalierbarkeit
 * Wartbarkeit
+## API vs BFF
+> Fachlichkeit ist das Stabilste was man hat --> Service API ist wichtig!
+Eine ähnliche Aussage wie die von Herrn Drotbohm. Man möchte keine Backend-Applikation für eine bestimmte Form des Frontends schreiben.
+* BFF dürfen keine Business Logik beinhalten --> Dienen nur der Zusammenführung von Komponenten
+![bff](https://github.com/Archi-Lab/fae-team-2/wiki/ressources/ui_backend_bff.png)
 ## Wiederverwendbare Komponenten
 * Decomposed UI
 ** Besteht aus Bestandteilen aus allen MS
@@ -13,10 +19,6 @@
 ** Wiederverwendbarkeit nur wenn erfüllt ist: Same Bounded Context? - JA -> Same Users and NEeds? - Ja -> Cost of Coupling? --> Kann Technologieabhängigkeiten mit sich bringen
 ![reuse vs decomposition](https://github.com/Archi-Lab/fae-team-2/wiki/ressources/ui-reuse-decomposition.png)
 * use before reuse
-## API vs BFF
-* Fachlichkeit ist das Stabilste was man hat --> Service API ist wichtig!
-* BFF dürfen keine Business Logik beinhalten --> Dienen nur der Zusammenführung von Komponenten
-![bff](https://github.com/Archi-Lab/fae-team-2/wiki/ressources/ui_backend_bff.png)
 
 ## Implementierung
 * Frontends to Backends
