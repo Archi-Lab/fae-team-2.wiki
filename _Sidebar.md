@@ -7,7 +7,7 @@ Burghof)](https://github.com/Archi-Lab/fae-team-2/wiki/Container-&-Execution-Env
     4. [Eventing mit Kafka (Sebastian Gauder)](https://github.com/Archi-Lab/fae-team-2/wiki/Eventing-mit-Kafka-(Sebastian-Gauder))
     5. [Workshop mit Studenten der sozialen Arbeit](https://github.com/Archi-Lab/fae-team-2/wiki/workshop-soziale-arbeit)
     6. [Fragen an die AOK](https://github.com/Archi-Lab/fae-team-2/wiki/Fragen-an-die-AOK)
-    7. [Micro Frontends (Wolf Schlegel, Niko Hellwig)] (https://github.com/Archi-Lab/fae-team-2/wiki/Micro-Frontends-over-UI-Monoliths-(Wolf-Schlegel-und-Niko-Hellwig)
+    7. [Micro Frontends (Wolf Schlegel, Niko Hellwig)](https://github.com/Archi-Lab/fae-team-2/wiki/Micro-Frontends-over-UI-Monoliths-(Wolf-Schlegel-und-Niko-Hellwig)
 3. Microserviceübergeifende Dokumente
     1. [Decision Log](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log)
     2. [Use Cases](https://github.com/Archi-Lab/fae-team-2/wiki/Use-Cases)
