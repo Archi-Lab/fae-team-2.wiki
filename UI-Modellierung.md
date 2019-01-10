@@ -27,6 +27,6 @@ Das Formular zum Anlegen bzw. Bearbeiten eines neuen Accounts ist fast identisch
 
 ![AsI Anlegen/Bearbeiten Formular](https://i.imgur.com/43no6cv.png)
 ## Kalender
-Auf dem Kalender können Termine angelegt, bearbeitet und gelöscht werden.
+Auf dem Kalender können Termine eingesehen, angelegt, bearbeitet und gelöscht werden. Diese SPA Komponente umfasst weitere visuelle Interaktions-Elemente, wie z.B. ein sich öffnendes Dialogfenster bei dem dann ein neuer Einträge angelegt werden kann. Diese sind ebenfalls Teil der SPA Component.
 
 ![Kalender](https://i.imgur.com/RkNqbu2.png)
