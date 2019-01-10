@@ -20,4 +20,5 @@ Die Einwilligungen können auf dieser Seite für einzelne Funktionen gegeben bzw
 Das Formular zum Anlegen bzw. Bearbeiten eines neuen Accounts ist fast identisch. Für das Anlegen eines neuen Accounts fehlt das Passwort.
 ![AsI Anlegen/Bearbeiten Formular](https://i.imgur.com/43no6cv.png)
 ## Kalender
+Auf dem Kalender können Termine angelegt, bearbeitet und gelöscht werden.
 ![Kalender](https://i.imgur.com/RkNqbu2.png)
