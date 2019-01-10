@@ -6,7 +6,7 @@ Die einzelnen SPA Components werden im folgenden inhaltlich illustriert. Dabei h
 
 # SPA Components
 
-## Navigation+
+## Navigation
 Die Navigationsleiste beinhalted alle Unterpunkte, die eine Bezugsperson beim Interagieren mit unseren Microservices benötigt.
 
 ![Navigation](https://i.imgur.com/Un94rUs.png)
