@@ -6,15 +6,18 @@ Die einzelnen SPA Components werden im folgenden inhaltlich illustriert. Dabei h
 
 # SPA Components
 
-## Navigation
+## Navigation+
+Die Navigationsleiste beinhalted alle Unterpunkte, die eine Bezugsperson beim Interagieren mit unseren Microservices benötigt.
 ![Navigation](https://i.imgur.com/Un94rUs.png)
 ## DVP Anlegen/Bearbeiten Formular
 ![DVP Anlegen/Bearbeiten Formular](https://i.imgur.com/s6HQuTW.png)
 ## DVP Löschen
 ![DVP Löschen](https://i.imgur.com/rsvwM3X.png)
 ## Einwilligungen
+Die Einwilligungen können auf dieser Seite für einzelne Funktionen gegeben bzw. entzogen werden. Eine offene Frage hierbeis ist, wie gewährleistet werden kann, dass die DVP tatsächlich den Funtkionen zustimmt.
 ![Einwilligungen](https://i.imgur.com/0RcY2Wf.png)
 ## AsI Anlegen/Bearbeiten Formular
+Das Formular zum Anlegen bzw. Bearbeiten eines neuen Accounts ist fast identisch. Für das Anlegen eines neuen Accounts fehlt das Passwort.
 ![AsI Anlegen/Bearbeiten Formular](https://i.imgur.com/43no6cv.png)
 ## Kalender
 ![Kalender](https://i.imgur.com/RkNqbu2.png)
