@@ -6,6 +6,7 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 * Beim Eventing werden nun die expliziten Objekte verschickt. Es liegt nun am Consumer, diese nach Bedarf aufzulösen.
 ### Sonstiges
 * IDs sind nun UUIDs
+* JSON Objekte der Producer sind nun im jeweiligen Repository unter _Events_ einsehbar.
 ## 21.12.2018
 * Im Workshop wurde aufgezeigt, dass die Ereignishistorie keinen ausreichend wichtigen Usecase hat, um sie zu behalten.
 * Als zu verwendende DB-Technologie haben wir uns für Postgres entschieden. Die Postgres-DBs werden dabei in eigenen Containern deployed.
