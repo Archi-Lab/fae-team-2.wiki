@@ -1,4 +1,11 @@
 In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen, die wir getroffen haben, dokumentiert.
+## 11.01.2018
+### 0. Iteration UI
+* Entscheidungen?
+### 1. Iteration Eventing
+* Beim Eventing werden nun die expliziten Objekte verschickt. Es liegt nun am Consumer, diese nach Bedarf aufzulösen.
+### Sonstiges
+* IDs sind nun UUIDs
 ## 21.12.2018
 * Im Workshop wurde aufgezeigt, dass die Ereignishistorie keinen ausreichend wichtigen Usecase hat, um sie zu behalten.
 * Als zu verwendende DB-Technologie haben wir uns für Postgres entschieden. Die Postgres-DBs werden dabei in eigenen Containern deployed.
