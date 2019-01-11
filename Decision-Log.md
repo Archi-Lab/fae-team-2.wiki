@@ -1,7 +1,7 @@
 In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen, die wir getroffen haben, dokumentiert.
 ## 11.01.2018
 ### 0. Iteration UI
-* Entscheidungen?
+* Wir haben uns für den Einsatz von SPA Components in all unseren Microservices entschieden. 
 ### 1. Iteration Eventing
 * Beim Eventing werden nun die expliziten Objekte verschickt. Es liegt nun am Consumer, diese nach Bedarf aufzulösen.
 ### Sonstiges
