@@ -1,4 +1,4 @@
-# Auswahlkriterien für die Entscheidugn zwischen Wohlstrukturierter Monolith oder Microservice
+# Auswahlkriterien für die Entscheidung zwischen Wohlstrukturierter Monolith oder Microservice
 ## Organisatorische Strukturen 
 Die Teams der Organisation sollten unabhängig voneinander arbeiten können (Stichwort Conway's Law). Einzelne Teams müssen alle benötigten Kompetenzen abdecken. Beim Wechsel zu agilen Strukturen können Organisatorische Schulden entstehen. D.h. das vorherschende Zuständigkeiten verteilt werden und somit die Entwicklung an bestimmten Stellen verlangsamt werden kann. 
 ## Technologieunabhängigkeit 
