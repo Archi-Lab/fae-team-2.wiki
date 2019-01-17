@@ -1,6 +1,6 @@
 # Auswahlkriterien für die Entscheidugn zwischen Wohlstrukturierter Monolith oder Microservice
 ## Organisatorische Strukturen 
-Die Teams der Organisation sollten unabhängig voneinander arbeiten können (Stichwort Conway's Law). Beim Wechsel zu agilen Strukturen können Organisatorische Schulden entstehen. D.h. das vorherschende Zuständigkeiten verteilt werden und somit die Entwicklung an bestimmten Stellen verlangsamt werden kann.
+Die Teams der Organisation sollten unabhängig voneinander arbeiten können (Stichwort Conway's Law). Einzelne Teams müssen alle benötigten Kompetenzen abdecken. Beim Wechsel zu agilen Strukturen können Organisatorische Schulden entstehen. D.h. das vorherschende Zuständigkeiten verteilt werden und somit die Entwicklung an bestimmten Stellen verlangsamt werden kann. 
 ## Technologieunabhängigkeit 
 Verschiedene Microservices können mit unterschiedlichen Sprachen implementiert werden. Dass heißt, dass die Organisation weniger spezifische Kompetenzen erwerben muss.
 ## Technische Schulden
@@ -14,3 +14,17 @@ Aufgrund der Anzahl von Services entsteht ein größerer Aufwand alle Systeme am
 ## Testing
 Ein erheblicher mehraufwand entsteht durch die Koordination von Tests zwischen den Services. 
 # Fallstudie FAE GPS Schuhsohle
+## Organisatorische Strukturen
+Die kleinen Teamsgrößen von agilen Techniken ist ideal für die Hochschulumgebung. Der Verwaltungsaufwand innerhalb der Teams steigt mit zunehmder Zahl. Vor allem bei Studierenden entstehen häufig Terminfindungsprobleme aufgrund der unterschiedlichen Tagespläne einzelner Mitglieder. 
+## Technologieunabhängigkeit
+Um die Ergebnisse verschiedener Teams vergleichbar zu halten sollte die selbe Technologie über alle Teams gleich bleiben. Außerdem ist es für die Betreuer einfacher bei Problemen Hilfe zu leisten. Die Technologieunabhängigkeit von Microservices hilft also in der FAllstudie wenig.
+## Technische Schulden
+????
+## Individuelle Skalierbartkeit
+Es ist durchaus denkbar, dass die Verwaltungsservices von Team zwei weniger Last erzeugen als die anderen Microservices.
+## Entkopplung auf Persistenzebene
+????
+## Organisatorischer Overhead
+Der Overhead wird über Docker geregelt. ????
+## Testing
+Das End to End testing zwischen den Microservices muss geklärt werden.
