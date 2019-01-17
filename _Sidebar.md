@@ -8,6 +8,7 @@ Burghof)](https://github.com/Archi-Lab/fae-team-2/wiki/Container-&-Execution-Env
     5. [Workshop mit Studenten der sozialen Arbeit](https://github.com/Archi-Lab/fae-team-2/wiki/workshop-soziale-arbeit)
     6. [Fragen an die AOK](https://github.com/Archi-Lab/fae-team-2/wiki/Fragen-an-die-AOK)
     7. [Micro Frontends (Wolf Schlegel, Niko Hellwig)](https://github.com/Archi-Lab/fae-team-2/wiki/Micro-Frontends-over-UI-Monoliths-(Wolf-Schlegel-und-Niko-Hellwig))
+    9. [Monolith vs Microservice](https://github.com/Archi-Lab/fae-team-2/wiki/Microservice-vs-Monolith)
 3. Microserviceübergeifende Dokumente
     1. [Decision Log](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log)
     2. [Use Cases](https://github.com/Archi-Lab/fae-team-2/wiki/Use-Cases)
@@ -17,7 +18,6 @@ Burghof)](https://github.com/Archi-Lab/fae-team-2/wiki/Container-&-Execution-Env
     6. [Mono- oder Multirepo?](https://github.com/Archi-Lab/fae-team-2/wiki/Mono-Repository-oder-Multi-Repository)
     7. [Containeraufteilung](https://github.com/Archi-Lab/fae-team-2/wiki/Containeraufteilung)
     8. [UI Konzept](https://github.com/Archi-Lab/fae-team-2/wiki/UI-Modellierung)
-    9. [Monolith vs Microservice](https://github.com/Archi-Lab/fae-team-2/wiki/Microservice-vs-Monolith)
 4. Einzelne Microservice Dokumentationen
     1. [Dementiell veränderte Person](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki)
     2. [Assoziierte Instanz](https://github.com/Archi-Lab/fae-team-2-assoziierte-instanz/wiki)
