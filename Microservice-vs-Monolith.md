@@ -9,7 +9,7 @@ Nachdem ein wohlstrukturierter Monolith erzeugt wurde, stellt sich die Frage, wi
 Die Individuell Scalierbarkeit und Verteilbarkeit von Microservices ist eine großer Pluspunkt. Microservices können effektiver auf erhöte Lasten reagieren und sind global auf cloudsysteme verteilbar. Wenn das System allerdings nur lokal arbeiten muss und oder keine Anwendungsfälle denkbar sind, bei denen Lastspitzen entstehen sind diese Vorteile zu vernachlässigen.
 ## Entkopplung auf Persistenzebene
 
-## Organisatorischer Overhead
+## Technischer organisatorischer Overhead
 Aufgrund der Anzahl von Services entsteht ein größerer Aufwand alle Systeme am laufen zu halten. Allerdings gibt es Tools wie Docker und Kubernetes, die diese Aufgaben unterstützten.
 ## Testing
 Ein erheblicher mehraufwand entsteht durch die Koordination von Tests zwischen den Services. 
@@ -19,12 +19,13 @@ Die kleinen Teamsgrößen von agilen Techniken ist ideal für die Hochschulumgeb
 ## Technologieunabhängigkeit
 Um die Ergebnisse verschiedener Teams vergleichbar zu halten sollte die selbe Technologie über alle Teams gleich bleiben. Außerdem ist es für die Betreuer einfacher bei Problemen Hilfe zu leisten. Die Technologieunabhängigkeit von Microservices hilft also in der FAllstudie wenig.
 ## Technische Schulden
-????
+Es ist vermutlich einfacher sich in 
 ## Individuelle Skalierbartkeit
 Es ist durchaus denkbar, dass die Verwaltungsservices von Team zwei weniger Last erzeugen als die anderen Microservices.
 ## Entkopplung auf Persistenzebene
 ????
-## Organisatorischer Overhead
+## Technischer organisatorischer Overhead
 Der Overhead wird über Docker geregelt. ????
 ## Testing
 Das End to End testing zwischen den Microservices muss geklärt werden.
+## Open Source
