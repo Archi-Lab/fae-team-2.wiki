@@ -1,5 +1,5 @@
 In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen, die wir getroffen haben, dokumentiert.
-## 11.01.2019
+## 18.01.2019
 * Wir sind der Meinung, dass sich Microservices für das Hochschulmodul besser eignen.
 * Dies ist eine strategische Entscheidung, da kein einzelnes Team entscheiden kann einen Monolithen zu bauen.
 ## 11.01.2019
