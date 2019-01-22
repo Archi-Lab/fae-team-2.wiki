@@ -9,7 +9,7 @@ Burghof)](https://github.com/Archi-Lab/fae-team-2/wiki/Container-&-Execution-Env
     6. [Fragen an die AOK](https://github.com/Archi-Lab/fae-team-2/wiki/Fragen-an-die-AOK)
     7. [Micro Frontends (Wolf Schlegel, Niko Hellwig)](https://github.com/Archi-Lab/fae-team-2/wiki/Micro-Frontends-over-UI-Monoliths-(Wolf-Schlegel-und-Niko-Hellwig))
     9. [Monolith vs Microservice](https://github.com/Archi-Lab/fae-team-2/wiki/Microservice-vs-Monolith)
-    10. [Resilience, Monitoring, Logging and Disaster Recovery Strategies (Marion Bruns, Komal Ahluwalla)](https://github.com/Archi-Lab/fae-team-2/wiki/Resilience,-Monitoring,-Logging-and-Disaster-Recovery-Strategies)
+    10. [Resilience, Monitoring, Logging and Disaster Recovery Strategies (Marion Bruns, Komal Ahluwalla)](https://github.com/Archi-Lab/fae-team-2/wiki/Resilience,-Monitoring,-Logging-and-Disaster-Recovery-Strategies-(Marion-Bruns,-Komal-Ahluwalla))
 3. Microserviceübergeifende Dokumente
     1. [Decision Log](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log)
     2. [Use Cases](https://github.com/Archi-Lab/fae-team-2/wiki/Use-Cases)
