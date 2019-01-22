@@ -1,3 +1,7 @@
-# Resilience, Monitoring, Logging and Disaster Recovery Strategies
-
 Deutsch or English? ...
+
+## Resilience
+
+## Monitoring and Logging 
+
+## Disaster Recovery
