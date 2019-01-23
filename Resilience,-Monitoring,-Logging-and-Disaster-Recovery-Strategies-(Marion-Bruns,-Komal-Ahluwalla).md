@@ -2,30 +2,59 @@
 
 ### Was ist das Ziel?
 * Optimierung der _mean time between failure_ durch schnelle Wiederherstellung.
-* Bei Ausfällen sollen die Auswirkungen auf das System so gut wie möglich beschränkt werden.
+* Bei Ausfällen sollen die Auswirkungen auf das System so gut wie möglich beschränkt werden (Fail gracefully).
 
 Es ist **NICHT** Ziel alle Ausfälle zu verhindern oder Veränderungen zu vermeiden.
 
 ### Ausfälle
-Ausfälle können alle möglichen Gründe für Verlust von Kunden sein. Z. B. Netzwerkprobleme, Datenbank abgestürzt / überladen, Service2Service-Kommunikation (in Folge von Veränderungen) und weitere.
+Ausfälle können alle möglichen Gründe für Nichtverfügbarkeit sein. Z. B. Netzwerkprobleme, Datenbank abgestürzt / überladen, Service2Service-Kommunikationsprobleme (in Folge von Veränderungen) und weitere.
+Sie sind unausweichlich und zum Großteil auf Veränderungen des Systems zurückzuführen.
 
 ### Maßnahmen
-**Grundvoraussetzungen**
-* Continuous delivery pipeline
-* Monitoring, Logging und Tracing der Application
-* Tests: Unit tests, Integragtion tests, consumer driven contract tests, functional tests, performance tests
-* Alles sollte Code sein (einschließlich der Infrastruktur und der CD pipelines)
-
-**Vorbereitung**
-* Häufige Backups
-* Regelmäßige Neustarts
-* _Pre-Production-Environment_ nutzen
-* Stress-Test des Production-System
-
-**Reaktion auf Ausfälle**
-* Automatisiertes Skalieren des Systems
-* Feature toggles
+* **Grundvoraussetzungen**
+  * Continuous delivery pipeline
+  * Monitoring, Logging und Tracing der Application
+  * Tests: Unit tests, Integragtion tests, consumer driven contract tests, functional tests, performance tests
+  * Alles sollte Code sein (einschließlich Infrastruktur und CD pipelines) -> durch ein Version-Controll-System verwaltet
+* **Vorbereitung**
+  * Häufige Backups (Funktionsfähigkeit sicherstellen)
+  * Regelmäßige Neustarts
+  * _Pre-Production-Environment_ nutzen
+  * Stress-Test des Production-System
+* **Reaktion auf Ausfälle**
+  * Automatisiertes Skalieren des Systems
+  * Availability regions
+  * Feature toggles
+  * Circuit breaker
+  * Isolation
+  * Caching
 
 ## Observability 
 
+### Monitoring
+### Logging
+### Tracing
+### (Instrumenting)
+### Alerting
+
 ## Disaster Recovery
+Messzahl ist die _mean time to recover_ (mttr).
+Ein Ausfall kann schneller behoben werden je früher er erkannt wird.
+Automatisiertes Monitoring kann Ausfälle erkennen bevor sie tatsächlich stattfinden.
+
+### Maßnahmen
+**Rollback**: 
+Wiederherstellung der letzten funktionsfähigen Version (automatisiert)
+
+**Blue-green deployment**: 
+Alte und neue Version laufen in der Übergangsphase gleichzeitig, die ältere als Fallback.
+
+**Fixing forward**: 
+Korrektur des Fehlers durch neue Version. Abhängig von Länge des _Path-to-Production_.
+
+**Kubernetes**:
+Software die vieles automatisiert, im Setup aber kompliziert sein kann.
+
+**ESCALATION**:
+Es sollte ein Eskalationsplan existieren für den Fall, dass es zum Disaster kommt.
+Dort wird festgelegt welche Stakeholder bei welchem Katastrophenlevel benachrichtigt werden.
