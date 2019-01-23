@@ -1,8 +1,7 @@
 ## Resilience
 
 ### Was ist das Ziel?
-* Optimierung der _mean time between failure_ durch schnelle Wiederherstellung.
-* Bei Ausfällen sollen die Auswirkungen auf das System so gut wie möglich beschränkt werden (Fail gracefully).
+Bei Ausfällen sollen die Auswirkungen auf das System so gut wie möglich beschränkt werden (Fail gracefully).
 
 Es ist **NICHT** Ziel alle Ausfälle zu verhindern oder Veränderungen zu vermeiden.
 
@@ -15,7 +14,7 @@ Sie sind unausweichlich und zum Großteil auf Veränderungen des Systems zurück
   * Continuous delivery pipeline
   * Monitoring, Logging und Tracing der Application
   * Tests: Unit tests, Integragtion tests, consumer driven contract tests, functional tests, performance tests
-  * Alles sollte Code sein (einschließlich Infrastruktur und CD pipelines) -> durch ein Version-Controll-System verwaltet
+  * Alles sollte Code sein (einschließlich Infrastruktur und CD pipelines) → durch ein Version-Controll-System verwaltet
 * **Vorbereitung**
   * Häufige Backups (Funktionsfähigkeit sicherstellen)
   * Regelmäßige Neustarts
@@ -31,11 +30,23 @@ Sie sind unausweichlich und zum Großteil auf Veränderungen des Systems zurück
 
 ## Observability 
 
-### Monitoring
+### Instrumentation and Monitoring
+Verwendung eines Dashboards um **Metriken** in geeigneter grafischer Form darzustellen:
+* System (CPU, Memory, Java Memory, Java Garbage Collector, ...)
+* Request-basierte Metriken (z.B. Anzahl der Requests, Antwortzeit, ...)
+
 ### Logging
+* Errors, Events, u.a.
+* Namenskonventionen folgen
+* Tools: ELK Stack: Elasticsearch, Logstash, Kibana (OpenSource) - Fluend (anstelle von Logstash) - Splunk (commercial)
+
 ### Tracing
-### (Instrumenting)
+* Nachverfolgen der Systemaktivitäten, die ein Request ausgelöst hat
+
 ### Alerting
+* Benachrichtigungen wenn bestimmte Bedingungen eintreten
+* Sinnvolle Bedingungen und Grenzwerte setzen, sonst ist die Wahrnehmbarkeit kritischer Meldungen eingeschränkt
+* Tools: Email, Slack, Hichat, Webhooks, OpsGenie, u.a.
 
 ## Disaster Recovery
 Messzahl ist die _mean time to recover_ (mttr).
