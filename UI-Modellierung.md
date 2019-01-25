@@ -1,6 +1,6 @@
 # Erläuterung
 
-Wir haben uns dafür entschieden, als UI-Paradigma auf SPA (Single Page Application) Components zurückzugreifen. Diese bieten eine Vielfalt von Integrationsmöglichkeiten und eignen sich gut für Frontends mit hoher Interaktivität. Außerdem sagt uns die hohe Wiederverwertbarkeit dieser Komponenten im Kontext unserer Domain zu.
+Wir haben uns dafür entschieden, als UI-Paradigma auf SPA (Single Page Application) Components zurückzugreifen. Diese bieten eine Vielfalt von Integrationsmöglichkeiten und eignen sich gut für Frontends mit hoher Interaktivität. 
 
 Die einzelnen SPA Components werden im folgenden inhaltlich illustriert. Dabei haben wir auf ein komplett style-neutrales Vorgehen Wert gelegt, da das etwaige Styling nicht von einzelnen Teams entschieden werden kann, sondern durch einen Produktweiten StyleGuide gesteuert werden würde.
 
