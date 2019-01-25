@@ -11,7 +11,7 @@ Die Navigationsleiste beinhalted alle Unterpunkte, die eine Bezugsperson beim In
 
 ![Navigation](https://i.imgur.com/Un94rUs.png)
 ## DVP Anlegen/Bearbeiten Formular
-Eine DVP kann mit diesem Formular in das System eingepflegt werden. Wer die DVP hinzufügt ists noch nicht geklärt.
+Eine DVP kann mit diesem Formular in das System eingepflegt werden. Wer die DVP hinzufügt ist noch nicht geklärt.
 
 ![DVP Anlegen/Bearbeiten Formular](https://i.imgur.com/s6HQuTW.png)
 ## DVP Löschen
