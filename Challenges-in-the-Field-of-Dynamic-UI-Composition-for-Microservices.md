@@ -31,7 +31,8 @@ Es bieten sich verschiedene Optionen, um den Übergang von einem schwer wartbare
     * Time to first byte reduzieren
     * Herausforderung: Viele Fragmente resultieren in vielen Includes, was auf Performanz schlägt
 
-Vorteile nach der Umsetzung
+# Vorteile nach der Umsetzung
+
 * Skalierbare Frontendentwicklung
 * 100% Entkoppelte Microservices auf Frontend-Ebene
 * Zentrale Stelle für Entwicklung und zum Anbringen von Middleware (tracking, security, metrics, logging, session)
