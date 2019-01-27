@@ -10,5 +10,6 @@ Es bieten sich verschiedene Optionen, um den Übergang von einem schwer wartbare
 * DUC - Dynamic UI Composition:
     * Ein Service beschreibt grundrezept der Seite
     * Die anderen Services stellen UI fragments zur verfügung
+    * Diese Lösung wurde gewählt
 
 # Challenges
