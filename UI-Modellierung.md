@@ -1,4 +1,22 @@
-# Erläuterung
+# 1.Iteration
+
+Das UI-Konzept wurde im Hinblick auf _Dynamic UI Composition_ (DUC) überarbeitet. Generell wird dieses Konzept als sinnvoll für die Umsetzung in allen Domänen betrachtet. Dies hat den Ursprung in den Überlappungen zwischen den Microservices. Beispielsweise bei der Bezugsperson, die prinzipiell einheitliche Informationen der Subdomänen DVP, Ungewöhnliche Route draußen, Behebung einer Notlage und unter Umständen auch ungewöhnliches Verhalten erhalten kann.
+Generell sehen wir hier parallelen zu dem Konzept der Headful Microservices.
+
+Für die Umsetzung der DUC würden wir ein _Template_ - Team und einen _Navigation_ - MS vorschlagen:
+
+Das Template-Team würde aufgrund einer zentralen Anordnung von Fragmenten sinnvoll sein.
+Der Navigation Microservice ist im Zusammenhang der komplexen Aufgabe der Navigationsstruktur sinnvoll. Außerdem sollte die Navigation einheitlich angepasst und verändert werden können.
+
+Fragmente:
+ 
+* DVP Anlegen/Bearbeiten Formular
+* DVP Löschen
+* Einwilligungen
+* AsI Anlegen/Bearbeiten Formular
+* Kalender
+
+# 0.Iteration
 
 Wir haben uns dafür entschieden, als UI-Paradigma auf SPA (Single Page Application) Components zurückzugreifen. Diese bieten eine Vielfalt von Integrationsmöglichkeiten und eignen sich gut für Frontends mit hoher Interaktivität. 
 
