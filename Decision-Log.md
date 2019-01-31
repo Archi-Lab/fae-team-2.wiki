@@ -1,4 +1,11 @@
 In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen, die wir getroffen haben, dokumentiert.
+## 01.02.2019
+### 1. Iteration UI
+* Um eine Kopplung zwischen den MS zu vermeiden, würden wir eine an DUC und Headful angelehnte Lösung anstreben. 
+   * Jeder Microservice müsste hierzu eigene UI Fragmente bereitstellen
+   * Es eine Komposition dieser Elemente stattfinden
+   * Ein Template organisiert die Fragmente
+   * Ein zusätzlicher Navigations-MS stellt eine UI-Navigation zur Verfügung
 ## 18.01.2019
 * Wir sind der Meinung, dass sich Microservices für das Hochschulmodul besser eignen.
 * Dies ist eine strategische Entscheidung, da kein einzelnes Team entscheiden kann einen Monolithen zu bauen.
