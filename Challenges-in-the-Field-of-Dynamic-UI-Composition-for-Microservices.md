@@ -9,12 +9,12 @@ Es bieten sich verschiedene Optionen, um den Übergang von einem schwer wartbare
     * Kein gutes Fundament für User Experience
 * Die gewählte Lösung: DUC - Dynamic UI Composition
     * Ein Service beschreibt grundrezept der Seite
-    * Die anderen Services stellen UI fragments zur verfügung
+    * Die anderen Services stellen UI fragments zur Verfügung
 
 # Challenges
 
 * Simplicity & Maintainability
-    * Am besten an etablierte HTML und HTTP standards halten
+    * Am besten an etablierte HTML und HTTP Standards halten
 * Templates & Includes
     * Includes werden asynchron aufgelöst → performant
     * Includes haben nur absolute URLS → performant
