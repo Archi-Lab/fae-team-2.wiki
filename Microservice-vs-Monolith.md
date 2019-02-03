@@ -23,7 +23,7 @@ Ein erheblicher Mehraufwand entsteht durch die Koordination von Tests zwischen d
 
 # Fallstudie FAE GPS Schuhsohle
 ## Organisatorische Strukturen
-Die kleinen Teamgrößen von agilen Techniken ist ideal für die Hochschulumgebung. Der Verwaltungsaufwand innerhalb der Teams steigt mit zunehmender Zahl. Vor allem bei Studierenden entstehen häufig Terminfindungsprobleme aufgrund der unterschiedlichen Tagespläne einzelner Mitglieder. 
+Die kleinen Teamgrößen von agilen Techniken ist ideal für die Hochschulumgebung. Der Verwaltungsaufwand innerhalb der Teams steigt mit zunehmender Zahl. 
 
 ## Technologieunabhängigkeit
 Um die Ergebnisse verschiedener Teams vergleichbar zu halten, sollte die selbe Technologie über alle Teams gleich bleiben. Außerdem ist es für die Betreuer einfacher bei Problemen Hilfe zu leisten. Die Technologieunabhängigkeit von Microservices hilft also in der Fallstudie wenig.
