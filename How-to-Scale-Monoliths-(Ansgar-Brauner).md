@@ -18,7 +18,8 @@ Man unterscheidet verschiedene Typen von (Sub)Domänen.
 2. _Supportive Domains_: Notwendige Unterstützungsdomäne ohne eigenen Geschäftswert, die jedoch ebenfalls zur Alleinstellung beitragen kann
 3. _Generic Domains_: Kein Geschäftswert, Kein Alleinstellungsmerkmal gegenüber Konkurrenz. Bei Generischen Domains macht es Sinn zu untersuchen, ob man externe Standardlösungen einbinden kann anstatt hier selber zu entwickeln.
 
-Für das Verständnis des Teamscopes kann es wertvoll sein, sich der Klassifizerung der eigenen Subdomäne bekannt zu sein. Vielleicht sollten wir das mal alle machen?
+Für das Verständnis des Teamscopes kann es wertvoll sein, sich der Klassifizerung der eigenen Subdomäne bekannt zu sein. 
+Anstoß für FAE-Veranstaltung: Vielleicht sollten wir das mal alle machen?
 
 ## _How to Guide Developers_
 
