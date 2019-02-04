@@ -34,8 +34,5 @@ Es ist vermutlich einfacher für das nächste Bearbeitungsteam sich in Microserv
 ## Individuelle Skalierbartkeit
 Es ist durchaus denkbar, dass die Verwaltungsservices dieser Subdomäne weniger Last erzeugen als die anderen Microservices.
 
-## Technischer organisatorischer Overhead
-Der Overhead wird momentan über Docker geregelt.
-
 ## Testing
 Das End-to-End-Testing zwischen den Microservices muss geklärt werden.
