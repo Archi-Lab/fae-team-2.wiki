@@ -6,6 +6,9 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
    * Es soll eine Komposition dieser Elemente stattfinden
    * Ein Template organisiert die Fragmente
    * Ein zusätzlicher Navigations-MS stellt eine UI-Navigation zur Verfügung (Details hierzu würden bei tatsächlicher UI-Umsetzung dann angegangen werden)
+### 3. Iteration: REST API
+* Rest reduziert auf Level 2 mit Links auf einzelne Ressourcen
+* Hintergrund ist die fehlende Notwendigkeit und der hohe Aufwand bei der Implementierung
 ## 18.01.2019
 * Wir sind der Meinung, dass sich Microservices für das Hochschulmodul besser eignen.
 * Dies ist eine strategische Entscheidung, da kein einzelnes Team entscheiden kann einen Monolithen zu bauen.
