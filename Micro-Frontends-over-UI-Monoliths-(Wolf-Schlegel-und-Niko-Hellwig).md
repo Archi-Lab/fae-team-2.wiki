@@ -1,8 +1,9 @@
 ## Wieso Micro Frontends?
-Gleiche Gründe wie für MS:
+Gleiche Gründe wie bei der Entscheidung für MS gegenpber Monolithen:
 * Teamgröße
 * Skalierbarkeit
 * Wartbarkeit
+* Unabhängigkeit bei Deployments
 
 ## _Headful_ MS
 
