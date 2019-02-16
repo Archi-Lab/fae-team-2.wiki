@@ -1,30 +1,26 @@
 ## Wieso Micro Frontends?
-Gleiche Gründe wie bei der Entscheidung für MS gegenpber Monolithen:
+Gleiche Gründe wie bei der Entscheidung für Microservice gegenüber Monolithen:
 * Teamgröße
 * Skalierbarkeit
 * Wartbarkeit
 * Unabhängigkeit bei Deployments
 
-## _Headful_ MS
+## _Headful_ Microservice
 
 <img src="https://github.com/Archi-Lab/fae-team-2/wiki/ressources/headfull_ms.png" alt="headful microservices"  width="35%">
 
-> Der Klärungsbedarf sinkt
+Der Klärungsbedarf sinkt gegenüber einer _headless_ Lösung, wo ein einzelnes UI Team Inhalte abstimmen und umsetzen muss. Dieses Team kann sich als Flaschenhals entpuppen.
 
-Gegenüber einer _headless_ Lösung, wo ein einzelnes UI Team Inhalte abstimmen und Umsetzen muss. Dieses Team wird im schlimmsten Fall zu einem Flaschenhals.
-
-> Weniger Teams --> weniger Abhängigkeiten dazwischen
+Weniger eng gekoppelte Teams --> weniger Abhängigkeiten dazwischen
 
 Diese Schlussfolgerung gilt auch für UI!
 
-> Aber: Technologieabhängigkeit zwischen den Teams
+Bezüglich Technologieabhängigkeit zwischen den Teams, muss Folgendes bedacht werden: Ein gemeinsames UI setzt zumindest auf dem Basislevel eine gemeinsame Technologiewahl voraus.
 
-Ein gemeinsames UI setzt eine gemeinsame Technologiewahl voraus.
+## API vs BFF (_Backends for Frontends_)
+Nichts ist in unserem Kontext stabiler als die Fachlichkeit. Dies bedeutet besondere Wichtigkeit für eine Service API.
 
-## API vs BFF
-> Fachlichkeit ist das Stabilste was man hat --> Service API ist wichtig!
-
-Eine ähnliche Aussage wie die von Herrn Drotbohm. Man möchte keine Backend-Applikation für eine bestimmte Form des Frontends schreiben.
+Eine ähnliche Aussage wie die von Herrn Drotbohm: Man möchte keine Backend-Applikation für eine bestimmte Form des Frontends schreiben.
 
 Es gibt drei allgemein akzeptierte Methoden zur Kommunikation zwischen Frontend und Backend MS:
 * Frontends to Backends
@@ -39,10 +35,10 @@ Es gibt drei allgemein akzeptierte Methoden zur Kommunikation zwischen Frontend 
 
 ## Wiederverwendbare Komponenten
 * Decomposed UI
-   * Besteht aus Bestandteilen aus allen MS
+   * Besteht aus Bestandteilen aus allen Microservices
 * Shared UI
    * Teams können eigene UI Komponenten entwerfen, die in einem UI an unterschiedlichen Stellen eingesetzt werden können (Beispiel Widgets)
-* Re-use versus decomposition
+* Re-use versus Decomposition
    * Je fachspezifischer eine Komponente wird, desto schwieriger wird eine Wiederverwendbarkeit
    * Nicht komplizierter machen, als es nötig ist.
    * Wiederverwendbarkeit nur wenn erfüllt ist: Same Bounded Context? - JA -> Same Users and NEeds? - Ja -> Cost of < > > 
