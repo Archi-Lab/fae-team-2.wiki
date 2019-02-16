@@ -1,4 +1,4 @@
-# Kernaussagen
+## Kernaussagen
 
 Im Folgenden werden die im Workshop gewonnenen Erkenntnisse aufgeführt, die unsere Subdomäne betreffen könnten.
 
