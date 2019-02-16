@@ -41,10 +41,11 @@ Es gibt drei allgemein akzeptierte Methoden zur Kommunikation zwischen Frontend 
 * Re-use versus Decomposition
    * Je fachspezifischer eine Komponente wird, desto schwieriger wird eine Wiederverwendbarkeit
    * Nicht komplizierter machen, als es nötig ist.
-   * Wiederverwendbarkeit nur wenn erfüllt ist: Same Bounded Context? - JA -> Same Users and NEeds? - Ja -> Cost of < > > 
-> Coupling? --> Kann Technologieabhängigkeiten mit sich bringen
-
-> use before reuse
+   * Wiederverwendbarkeit nur wenn folgende Bedinungen erfüllt sind: 
+        * Same Bounded Context
+        * Same Users and Needs? 
+        * Cost of Recreating ist größer als Cost of Coupling
+   * Wiederverwendung Kann Technologieabhängigkeiten mit sich bringen
 
 <img src="https://github.com/Archi-Lab/fae-team-2/wiki/ressources/ui-reuse-decomposition.png" alt="ui-reuse"  width="70%">
  
