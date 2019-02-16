@@ -79,6 +79,7 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 * Der Hauptverantwortliche wird zu einer Rolle im Aggregat der Bezugsperson
 * Das Aggregat der Bezugsperson wird für die eindeutige Begrifflichkeit in "Assoziierte Instanz" umbenannt (short 'AsI')
 * Es ergeben sich 2 Microservices: DVP und AsI, weil die AsI neben der Verknüpfung zur DVP auch noch Nutzerverwaltungsaufgaben für AsIs hat.
+* Wir haben uns gegen die Konzeption und Implementierung eines umfassenden Rollen-Rechte-Systems und zugehöriger Managementfunktionalität entschieden, da dies zum Einen nicht durch unsere Stakeholder gefordert und zum Anderen der Aufwand den Rahmen dieser Veranstaltung gesprengt hätte. 
 * _Positionsdaten_ wurde in _Bewegungsprofil_ umbenannt. Das ist nach unserem Verständnis konform mit der Definition des Bewegungsprofils im Lastenhefts und hat den Hintergrund, dass wir den Use Case _Bewegungsprofil einsehen_ hinzugefügt haben
 * _Ereignisprotokoll/-historie_ wurde in _Ereignisprotokoll_ umbenannt. Das hat den Hintergrund, dass wir den Use Case _Ereignisprotokoll einsehen_ hinzugefügt haben
 ## 09.11.2018
@@ -97,7 +98,7 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 ### 1. Iteration: Context Map
 * Einwilligung wurde in das Aggregat der DVP aufgenommen, da sie über die DVP referenziert werden kann und als aggregatloses Value-Object nicht DDD konform ist.
 * Hauptverantwortlicher zu Aggregat umformuliert.
-* Wir haben keine Services identifizieren können.
+* Wir haben keine Services identifiziert.
 ## 26.10.2018
 ### 0. Iteration: Context Map
 * Aggregat: DVP
