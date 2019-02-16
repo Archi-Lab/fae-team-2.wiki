@@ -1,5 +1,3 @@
-# Workshop
-
 ## Docker / Container
 Der Hauptunterschied von Containern zu virtuellen Maschinen ist, dass nur ein Prozessbaum beschrieben wird und kein komplettes Betriebssystem. Dadurch kann ein schnelles Start/Stop Verhalten erreicht werden.
 Es können also viele kleine containerisierte Anwendungen auf einer Maschine und einem Betriebssystem betrieben werden. 
