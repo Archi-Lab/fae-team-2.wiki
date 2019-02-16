@@ -1,4 +1,4 @@
-# The Journey
+## The Journey
 
 Es bieten sich verschiedene Optionen, um den Übergang von einem schwer wartbaren Monolithen hin zu Microservices im Hinblick auf die UI zu realisieren:
 * Single Page Application als Frontend-Monolith, dass die Microservice-UIs anspricht um Daten abzurufen
@@ -10,7 +10,7 @@ Es bieten sich verschiedene Optionen, um den Übergang von einem schwer wartbare
     * Ein Service beschreibt grundrezept der Seite
     * Die anderen Services stellen UI fragments zur Verfügung
 
-# Challenges
+## Challenges
 
 * Simplicity & Maintainability
     * Am besten an etablierte HTML und HTTP Standards halten
@@ -30,7 +30,7 @@ Es bieten sich verschiedene Optionen, um den Übergang von einem schwer wartbare
     * Time to first byte reduzieren
     * Herausforderung: Viele Fragmente resultieren in vielen Includes, was auf Performanz schlägt
 
-# Vorteile nach der Umsetzung
+## Vorteile nach der Umsetzung
 
 * Skalierbare Frontendentwicklung
 * 100% Entkoppelte Microservices auf Frontend-Ebene
