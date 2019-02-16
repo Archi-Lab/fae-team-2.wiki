@@ -1,5 +1,3 @@
-# REST-Workshop
-
 ## Rolle von JPA
 
 JPA wird verwendet um das abstrahierte Geschäftsmodell in Spring Boot als Framework abzubilden
