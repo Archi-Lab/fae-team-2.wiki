@@ -1,25 +1,25 @@
 ## Resilience
 
 ### Was ist das Ziel?
-Bei Ausfällen sollen die Auswirkungen auf das System so gut wie möglich beschränkt werden (Fail gracefully).
+Bei Ausfällen sollen die Auswirkungen auf das System so weit wie möglich beschränkt werden (Fail gracefully).
 
 Es ist **NICHT** Ziel alle Ausfälle zu verhindern oder Veränderungen zu vermeiden.
 
 ### Ausfälle
-Ausfälle können alle möglichen Gründe für Nichtverfügbarkeit sein. Z. B. Netzwerkprobleme, Datenbank abgestürzt / überladen, Service2Service-Kommunikationsprobleme (in Folge von Veränderungen) und weitere.
+Ausfälle können diverse Gründe für Nichtverfügbarkeit sein. Z.B. Netzwerkprobleme, Überladung oder Absturz der Datenbank, Service2Service-Kommunikationsprobleme (in Folge von Veränderungen) und weitere.
 Sie sind unausweichlich und zum Großteil auf Veränderungen des Systems zurückzuführen.
 
 ### Maßnahmen
 * **Grundvoraussetzungen**
   * Continuous delivery pipeline
   * Monitoring, Logging und Tracing der Application
-  * Tests: Unit tests, Integragtion tests, consumer driven contract tests, functional tests, performance tests
-  * Alles sollte Code sein (einschließlich Infrastruktur und CD pipelines) → durch ein Version-Controll-System verwaltet
+  * Tests: Unit tests, Integration tests, consumer driven contract tests, functional tests, performance tests
+  * So viel wie möglich sollte in Codeform realisiert werden (einschließlich Infrastruktur und CD pipelines) → durch ein Version-Control-System verwaltet
 * **Vorbereitung**
   * Häufige Backups (Funktionsfähigkeit sicherstellen)
   * Regelmäßige Neustarts
   * _Pre-Production-Environment_ nutzen
-  * Stress-Test des Production-System
+  * Stress-Test des Production-Systems
 * **Reaktion auf Ausfälle**
   * Automatisiertes Skalieren des Systems
   * Availability regions
@@ -46,7 +46,7 @@ Verwendung eines Dashboards um **Metriken** in geeigneter grafischer Form darzus
 ### Alerting
 * Benachrichtigungen wenn bestimmte Bedingungen eintreten
 * Sinnvolle Bedingungen und Grenzwerte setzen, sonst ist die Wahrnehmbarkeit kritischer Meldungen eingeschränkt
-* Tools: Email, Slack, Hichat, Webhooks, OpsGenie, u.a.
+* Tools: Email, Slack, Hichat, Webhooks, OpsGenie, u.A.
 
 ## Disaster Recovery
 Messzahl ist die _mean time to recover_ (mttr).
@@ -64,8 +64,8 @@ Alte und neue Version laufen in der Übergangsphase gleichzeitig, die ältere al
 Korrektur des Fehlers durch neue Version. Abhängig von Länge des _Path-to-Production_.
 
 **Kubernetes**:
-Software die vieles automatisiert, im Setup aber kompliziert sein kann.
+Software die starke Unterstützung bei der Automatisierung bietet, im Setup aber kompliziert sein kann.
 
 **ESCALATION**:
-Es sollte ein Eskalationsplan existieren für den Fall, dass es zum Disaster kommt.
+Es sollte ein Eskalationsplan existieren für den Fall, dass es zum Desaster kommt.
 Dort wird festgelegt welche Stakeholder bei welchem Katastrophenlevel benachrichtigt werden.
