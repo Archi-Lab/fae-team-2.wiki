@@ -1,5 +1,3 @@
-# Workshop
-
 ## Teamstruktur
 
 Für die Verwaltung von Suddomänen werden _Squads_ eingesetzt. Diese unterteilen sich in _Teams_, welche dann jeweils für einen Microservice zuständig sind. 
