@@ -38,9 +38,7 @@ Events und Ressourcen sollten hierbei separiert werden und Protokolle sollten ge
 ## 6. Choreography over Orchestration
 Die als Choreographie bezeichnete Kopplung zwischen Teams und hohe Selbstbestimmung der Teams ist wünschenswert und ein zentraler Bestandteil des Konzepts _Microservice_. Daher steuert keine zentrale Orchestrierung (wie bei SOA) die Microservicelandschaft.
 
-Es ist auch denkbar, einen Mittelweg zwischen Choreographie
-
-High level orchestration and bilateral choreography
+Es ist auch denkbar, einen Mittelweg zwischen Choreographie zu wählen: _High level orchestration and bilateral choreography_
 
 ## 7. Secrets Management
 Es ist zu empfehlen alle Geheimnisse an zentraler Stelle verschlüsselt zu speichern. Beim Start eines Microservices muss dieser mit einem Token die benötigten Geheimnise erfragen und im Anschluss lokal speichern.
