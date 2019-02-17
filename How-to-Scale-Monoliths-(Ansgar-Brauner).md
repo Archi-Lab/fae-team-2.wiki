@@ -1,6 +1,6 @@
 ## Teamstruktur
 
-Für die Verwaltung von Suddomänen werden _Squads_ eingesetzt. Diese unterteilen sich in _Teams_, welche dann jeweils für einen Microservice zuständig sind. 
+Für die Verwaltung von Suddomänen werden _Squats_ eingesetzt. Diese unterteilen sich in _Teams_, welche dann jeweils für einen Microservice zuständig sind. 
 
 Auch innerhalb der Teamstruktur sollten sich zentrale **Designziele** wiederspiegeln: 
 1. Dezentralisierung: Entscheidungen werden nicht zentral durch Management oder eine übergeordnetes Architekturinstanz getroffen, sondern durch die Softwareentwickler*innen innerhalb der Teams.
