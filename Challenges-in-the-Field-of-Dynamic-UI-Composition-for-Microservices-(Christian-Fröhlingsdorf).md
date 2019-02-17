@@ -7,8 +7,8 @@ Es bieten sich verschiedene Optionen, um den Übergang von einem schwer wartbare
     * Sehen gut getrennt aus, sind es aber nicht: "Warenkorb" z.B. wird überall verwendet, soll aber nicht jedes mal neu von jedem SCS-Team gebaut werden. 
     * Kein gutes Fundament für User Experience
 * Die gewählte Lösung: DUC - Dynamic UI Composition
-    * Ein Service beschreibt grundrezept der Seite
-    * Die anderen Services stellen UI fragments zur Verfügung
+    * Ein Service beschreibt Grundrezept der Seite
+    * Die anderen Services stellen _UI fragments_ zur Verfügung
 
 ## Challenges
 
@@ -27,7 +27,7 @@ Es bieten sich verschiedene Optionen, um den Übergang von einem schwer wartbare
         * kleine Content-Includes: Fallback-Element das angezeigt wird
     * Session-Management durch Cookies
 * Performance
-    * Time to first byte reduzieren
+    * _Time to first byte_ reduzieren
     * Herausforderung: Viele Fragmente resultieren in vielen Includes, was auf Performanz schlägt
 
 ## Vorteile nach der Umsetzung
@@ -38,9 +38,9 @@ Es bieten sich verschiedene Optionen, um den Übergang von einem schwer wartbare
 * Ebene über die Performanz auf der ganzen Microservice-Landscape verbessert werden kann
 * Lernerfolge
     * Viele kleine Fragmente werfen Herausforderungen auf
-    * Die Autonomie der Fragment-Providing Teams steigt
-    * E2E Verantwortung ist für Fragment-Including Teams schwerer warzunehmen
-    * Testing der einzelnen Fragmente ist einfach
+    * Die Autonomie der Fragment-Providing-Teams steigt
+    * E2E Verantwortung ist für Fragment-Including Teams schwerer wahrzunehmen
+    * Atomares Testing der einzelnen Fragmente ist einfach
     * Komplexität der Landscape steigt
     * A-B-Tests lassen sich gut umsetzen um UX bei Änderungen zu messen
 
