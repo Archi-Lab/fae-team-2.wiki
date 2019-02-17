@@ -27,7 +27,7 @@ Dafür bieten sich Technologien zur Orchestrierung, wie Docker Swarm oder Kubern
 Es ist allerdings unwahrscheinlich, dass Container Orchestrierung im Rahmen des Projektes relevant wird.
 
 ## Empfehlungen für die Containerisierung
-* Exakt ein Microservice in je einen Container, der die Ablaufumgebung beschreibt. So kann ein Dienst unabhängig von anderen skalierbar gemacht werden.
-* Subdomänen können in Container zusammengefasst werden, solange diese gleich skalieren.
+* Exakt ein Microservice in je einem Container, der die Ablaufumgebung beschreibt. So kann ein Dienst unabhängig von anderen skalierbar gemacht werden.
+* Davon abzuweichen und Subdomänen in einem Container zusammenzufassen, macht nur dann Sinn, wenn diese wirklich gleich skalieren.
 * Datenbanken in Container auslagern.
 * Falls nötig: Ergänzung durch VM beispielsweise für altbackene nicht für Cloud gebaute Software, wie eine umfangreiche Oracle-Datenbank, die schlecht in einem Container unterzubringen ist.
