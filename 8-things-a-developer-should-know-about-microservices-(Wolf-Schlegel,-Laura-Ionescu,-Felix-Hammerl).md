@@ -41,7 +41,7 @@ Die als Choreographie bezeichnete Kopplung zwischen Teams und hohe Selbstbestimm
 Es ist auch denkbar, einen Mittelweg zwischen Choreographie zu wählen: _High level orchestration and bilateral choreography_
 
 ## 7. Secrets Management
-Es ist zu empfehlen alle Geheimnisse an zentraler Stelle verschlüsselt zu speichern. Beim Start eines Microservices muss dieser mit einem Token die benötigten Geheimnise erfragen und im Anschluss lokal speichern.
+Es ist zu empfehlen alle Geheimnisse, wie bspw. Passwörter, an zentraler Stelle verschlüsselt zu sichern. Beim Start eines Microservices muss dieser mit einem Token die benötigten Geheimnise erfragen. Die Geheimnisse dürfen nie in Klartext dauerhaft irgendwo gespeichert werden.
 
 ## 8. Consumer Driven Contacts
 Consumer Driven Contacts sind High level Integration Test, die vom Consumer erstellt werden. Die Producer Teams können anhand dieser ihren Service verifizieren. Der Vorteil hiervon ist, dass die Producer bei Änderungen selber fehler erkennen können, bevor updates deployt werden.
