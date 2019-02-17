@@ -15,24 +15,24 @@ Die individuelle Skalierbarkeit und Verteilbarkeit von Microservices ist eine gr
 Bei Microservices sind die Datenbanken der Microservices getrennt voneinander.
 
 ### Technischer organisatorischer Overhead
-Aufgrund der Anzahl von Services entsteht ein größerer Aufwand alle Systeme am laufen zu halten. Allerdings gibt es Tools wie Docker und Kubernetes, die diese Aufgaben unterstützten.
+Aufgrund der Anzahl von Services entsteht ein größerer Aufwand alle Systeme am Laufen zu halten. Hier gibt es Tools wie Docker und Kubernetes, die diese Aufgaben unterstützten.
 
 ### Testing
-Ein erheblicher Mehraufwand entsteht durch die Koordination von Tests zwischen den Services. 
+Ein erheblicher Mehraufwand entsteht durch die Koordination von Tests, die verschiedene Microservices ansprechen. 
 
 
 ## Fallstudie FAE GPS Schuhsohle
 ### Organisatorische Strukturen
-Die kleinen Teamgrößen von agilen Techniken ist ideal für die Hochschulumgebung. Der Verwaltungsaufwand innerhalb der Teams steigt mit zunehmender Zahl. 
+Die kleinen Teamgrößen von agilen Techniken sind ideal für die Hochschulumgebung. Der Verwaltungsaufwand innerhalb der Teams steigt mit zunehmender Mitgliedszahl. 
 
 ### Technologieunabhängigkeit
-Um die Ergebnisse verschiedener Teams vergleichbar zu halten, sollte die selbe Technologie über alle Teams gleich bleiben. Außerdem ist es für die Betreuer einfacher bei Problemen Hilfe zu leisten. Die Technologieunabhängigkeit von Microservices hilft also in der Fallstudie wenig.
+Um die Ergebnisse verschiedener Teams vergleichbar zu halten, sollte die Technologie über alle Teams gleich bleiben. Außerdem ist es für die Betreuer einfacher bei Problemen Hilfe zu leisten. Die Technologieunabhängigkeit von Microservices hilft also in der Fallstudie wenig, dies ist aber lediglich dem Hochschulkontext geschuldet.
 
 ### Technische Schulden
-Es ist vermutlich einfacher für das nächste Bearbeitungsteam sich in Microservices einzuarbeiten als in Monolithen. Das sollte den Abbau von technischen Schulden und die Erweiterung des Systems vereinfachen. Analog gilt dies, wenn das System später als Open Source Projekt veröffentlicht wird.
+Es ist vermutlich einfacher für das nächste Bearbeitungsteam sich in ausgewählte Microservices einzuarbeiten als in einen gesamten Monolithen. Das sollte den Abbau von technischen Schulden und die Erweiterung des Systems vereinfachen. Analog gilt dies, wenn das System zu einem späteren Zeitpunkt als Open Source Projekt veröffentlicht wird.
 
 ### Individuelle Skalierbartkeit
 Es ist durchaus denkbar, dass die Verwaltungsservices dieser Subdomäne weniger Last erzeugen als die anderen Microservices.
 
 ### Testing
-Das End-to-End-Testing zwischen den Microservices muss geklärt werden.
+Das End-to-End-Testing zwischen den Microservices stellt eine weitere künftige Aufgabe dar, die noch nicht tangiert wurde. Offene Fragen sind hier u.A. Test-Scope und Technologiewahl. 
