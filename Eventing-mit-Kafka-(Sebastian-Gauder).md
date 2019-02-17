@@ -16,7 +16,7 @@ Es Services ermöglichen sich asynchron und performant mit Daten zu versorgen, b
     * Payload (Details): Hier gesamte Entities versenden.
 
 ## Regeln
-* Events müssen selfcontained sein (nicht mit einem nachgezogenen Rest-Aufruf)
+* Events müssen selfcontained sein (nicht mit einem nachgezogenen Rest-Aufruf) _**Achtung: Dies wurde in anderen Vorträgen angezweifelt.**_
 * Transaktionale Vollständigkeit: Man darf kein Folge-Event benötigen, um wieder in einen konsistenten Systemzustand zu gelangen
 * "Only true facts must be published / committed" (z.b. ERST in DB speichern, dann Event über Datenpersistierung abschicken. Andersherum wäre ein Verstoß gegen diese Regel.)
 
