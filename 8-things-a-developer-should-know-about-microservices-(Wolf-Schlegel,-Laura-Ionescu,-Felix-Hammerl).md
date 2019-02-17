@@ -1,37 +1,9 @@
-* Größe von Microservices
-  * Wenige Wochen neu schreiben
-  * Bounded Context
-  * Zu große -> kleine Monolithen
-  * Zu kleine MS hoher Kommunikationsaufwamd
-  * Always follow the domain
-* No Big Bang Releases 
-  * Kleine inkrementelle Änderungen
-* Pull over Push
-  * Pulling: autoabarbeitung von Eventstreams
-  * Push bei einzeln auftretenden Events oder manueller Fehlerbehandlung
-* Choreography over Orchestratiom
-  * Orchestration (starke Abhängigkeiten)
-  * Choreography (lose Kopplung, asynchron)
-* Microservice Templates
-  * Oft benötigte Komponenten wie Logging, Monitoring und Persistence
-  * Template mit benötigten Komponenten
- Use before reuse
-* Security
-  * Geheimnisse an zentraler Stelle verschlüsselt speichern
-  * Service beim Start mit Token Geheimnis erfragen und speichern
-* Componente Security
-  * Externe Komponenten werden immer verendet, bringen allerdings inhärente Risiken mit sich
-  * Gleiche Rechte wie eigener Code
-  * Müssen auf aktuellem Stand gehalten werden
-  * Automatiserte Wege um Sicherheitslücken zu erkennen und Aktualisierungen zu starten
-* Consumer driven contracts
-  * High level Integration Test
-  * Test vom Consumer erstellt für Producer-Team
-
 ## 1. How Big is a Microservice?
 Die Größe eines Microservice kann variieren, wobei sowohl zu große als auch zu kleine Microservices Nachteile mit sich bringen. Als Startpunkt um die Größe festzulegen bietet sich der Domänenschnitt und Bounded Context an. Die letzendliche Festlegung der Microservices orientiert sich daran, wie hier sinnvolle Schnitte und Aufteilungen vorgenommen werden können, die einer losen Kopplung dienlich sind. 
 
-Eine Faustregel ist: Innerhalb weniger Wochen sollte jeder Microservice komplett neu geschrieben werden können. 
+Faustregeln die beachtet werden sollten sind: 
+Innerhalb weniger Wochen sollte jeder Microservice komplett neu geschrieben werden können.
+Always follow the Domain! 
 
 ## 2. Incremential Releases
 Es wird stark davon abgeraten, große, allumfassende Änderungen auf einen Schlag live gehen zu lassen. Ein solches Vorgehen wird als Big Bang Release bezeichnet. 
@@ -40,7 +12,7 @@ Empfohlen wird stattdessen auf kleinere incrementielle Releases zurückzugreifen
 
 ## 3. Microservice Templates
 
-Es empfiehlt sich der Gebrauch von Microservice-Templates für Monitoring, Logging und Persistence, so dass diese wiederzuverwendenden Bestandteile beim Neuanlegen eines Microservices gleich beinhaltet werden.
+Es empfiehlt sich der Gebrauch von Microservice-Templates für Bestandteile von Microservices die wiedercerwendet werden. Beim Neuanlegen eines Microservices können Komponenten wie Monitoring, Logging und Persistence einheitlich importiert werden.
 
 ## 4. Component Security
 
@@ -61,15 +33,17 @@ Quick wins:
 ## 5. Pull over Push
    Services fordern exakt die Daten mittels _pull _an, die sie brauchen. Es wird nicht gezielt an andere Services _gepusht_. Dies ist insbesondere für Errorhandling vorteilhaft.
 
-Events und Ressourcen sollten hierbei separiert werden und Protokolle sollten gegenüber Produkten priorisiert werden, um sich von letzteren nicht zu abhängig zu machen.
+Events und Ressourcen sollten hierbei separiert werden und Protokolle sollten gegenüber Produkten priorisiert werden, um sich von letzteren nicht zu abhängig zu machen. Bei Events, die einzeln auftreten oder bei manueller Fehlerbehandlung kann trotzdem auf eine Pushstrategie zurückgegriffen werden.
 
 ## 6. Choreography over Orchestration
 Die als Choreographie bezeichnete Kopplung zwischen Teams und hohe Selbstbestimmung der Teams ist wünschenswert und ein zentraler Bestandteil des Konzepts _Microservice_. Daher steuert keine zentrale Orchestrierung (wie bei SOA) die Microservicelandschaft.
 
-Es ist auch denkbar, einen Mittelweg zwischen Choreographiie
+Es ist auch denkbar, einen Mittelweg zwischen Choreographie
 
 High level orchestration and bilateral choreography
 
 ## 7. Secrets Management
-## 8. Consumer Driven Contacts
+Es ist zu empfehlen alle Geheimnisse an zentraler Stelle verschlüsselt zu speichern. Beim Start eines Microservices muss dieser mit einem Token die benötigten Geheimnise erfragen und im Anschluss lokal speichern.
 
+## 8. Consumer Driven Contacts
+Consumer Driven Contacts sind High level Integration Test, die vom Consumer erstellt werden. Die Producer Teams können anhand dieser ihren Service verifizieren. Der Vorteil hiervon ist, dass die Producer bei Änderungen selber fehler erkennen können, bevor updates deployt werden.
