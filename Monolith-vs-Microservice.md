@@ -3,7 +3,7 @@
 Die Teams der Organisation sollen unabhängig voneinander arbeiten können (Stichwort Conway's Law). Einzelne Teams müssen alle benötigten Kompetenzen abdecken. Beim Wechsel zu agilen Strukturen können Organisatorische Schulden entstehen. D.h., dass vorherrschende Zuständigkeiten verteilt werden und somit die Entwicklung an bestimmten Stellen verlangsamt werden kann. 
 
 ### Technologieunabhängigkeit 
-Verschiedene Microservices können mit unterschiedlichen Sprachen implementiert werden. Dass heißt, dass die Organisation weniger spezifische Kompetenzen erwerben muss.
+Verschiedene Microservices können mit unterschiedlichen Sprachen implementiert werden. Daraus folgt, dass die Organisation weniger spezifische Kompetenzen erwerben muss und so effektiver Entwickler und andere Fachkräfte anwerben kann.
 
 ### Technische Schulden
 Nachdem ein wohlstrukturierter Monolith erzeugt wurde, stellt sich die Frage, wie lange die Strukturen erhalten bleiben bzw. wie lange alle Prinzipien eingehalten werden. Die Praxis zeigt, dass dies selten der Fall ist. Aber auch bei Microservices können sich technische Schulden anhäufen, wenn diese nicht regelmäßig abgebaut werden. 
