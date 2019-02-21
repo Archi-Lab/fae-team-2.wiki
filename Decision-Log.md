@@ -20,7 +20,8 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 * Dies ist eine strategische Entscheidung, da kein einzelnes Team entscheiden kann einen Monolithen zu bauen.
 ## 11.01.2019
 ### 0. Iteration UI
-* Wir haben uns für den Einsatz von SPA Components in all unseren Microservices entschieden. 
+* Wir haben uns dafür entschieden, als UI-Paradigma auf SPA (Single Page Application) Components zurückzugreifen. Diese bieten eine Vielfalt von Integrationsmöglichkeiten und eignen sich gut für Frontends mit hoher Interaktivität. 
+* Die vorgestellten Komponenten sind als ein Vorschlag für ein zukünftiges UI Konzept zu verstehen.
 ### 1. Iteration Eventing
 * Beim Eventing werden nun die expliziten Objekte verschickt. Es liegt nun am Consumer, diese nach Bedarf aufzulösen.
 ### Sonstiges
