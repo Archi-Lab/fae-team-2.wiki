@@ -23,7 +23,7 @@ Ein erheblicher Mehraufwand entsteht durch die Koordination von Tests, die versc
 
 ## Fallstudie FAE GPS Schuhsohle
 
-Fragestellung aus der Veranstaltung zum Vortrag bezogen auf das Anwendungsbeispiel der GPS-Schuhsohle:
+1. Fragestellung aus der Veranstaltung zum Vortrag bezogen auf das Anwendungsbeispiel der GPS-Schuhsohle:
 Herr Nockemann hat ein Zielbild eines „gut strukturierten Monolithen“ beschrieben. Wenn wir Ihnen den MS-Architekturstil nicht vorgegeben hätten, was wäre dann Ihre Wahl für Ihre Subdomäne gewesen? Gut strukturierter Monolith  oder  Zusammenspiel mehrerer Microservices?
 
 Wir sind der Meinung, dass sich Microservices für das Hochschulmodul besser eignen. Im Folgenden wird dies unter verschiedenen Gesichtspunkten näher beleuchtet.
@@ -42,3 +42,9 @@ Es ist durchaus denkbar, dass die Verwaltungsservices dieser Subdomäne weniger 
 
 ### Testing
 Das End-to-End-Testing zwischen den Microservices stellt eine weitere künftige Aufgabe dar, die noch nicht tangiert wurde. Offene Fragen sind hier u.A. Test-Scope und Technologiewahl. 
+
+## Strategische vs taktische Entscheidung für oder gegen MS
+2. Fragestellung aus der Veranstaltung zum Vortrag:
+Ist dies (Monolith oder Microservices) eine Frage strategischer oder taktischer Architektur? D.h. ist eine übergreifende Entscheidung  für  die  gesamte  Applikationsdomäne  (strategisch)  nötig,  oder  kann  jede Subdomäne ihre Entscheidung unabhängig für sich selbst treffen (taktisch)?
+
+Für die gesamte Applikationsdomäne ist es eine strategische Entscheidung sich für oder gegen einen Monolithen zu entscheiden. Fällt hier die Entscheidung für Microservices, könnte man auf Subdomänenebene die Entscheidung treffen für Microservices im Sinne des DDD oder für ein Self-Contained System, das sich nach außen wie ein Microservice verhält. Wir sind der Meinung, dass eine Festlegung auf eine Microservice Architektur auf strategischer Ebene getroffen werden sollte. Dies Begründen wir darin, dass die Vorteile (Deploybarkeit, Wartbarkeit, Resilience, Time2Market, ...) einer Microservicearchitektur langfristig nur so garantiert werden können. Im Fall der GPS-Schuhsohle wäre es möglich, dass das System größer wird, wenn es im Feld zur Anwendung kommt. Es kann nicht ausgeschlossen werden, dass eine Subdomäne wie beispielsweise das _Ungewöhnliche Verhalten_ durch neue Funktionswünsche weiter wächst. Wäre die Entscheidung dieser Subdomäne auf einen Monolithen gefallen, bestünde nun die Gefahr, dass der Monolith unstrukturiert wird. Die Skalierbarkeit der Monolithen wäre von Beginn an schwieriger, als die der Microservices.
