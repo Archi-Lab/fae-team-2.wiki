@@ -1,4 +1,5 @@
 ## Vergleich
+Im Folgenden sind die Notizen aufgeführt, die im Vorfeld für die Gruppendiskussion über Mono- vs Multi-Repository gemacht wurden.
 
 ### Multi Repository
 
