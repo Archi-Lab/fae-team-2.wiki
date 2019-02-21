@@ -1,4 +1,9 @@
 In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen, die wir getroffen haben, dokumentiert.
+## 21.02.2019
+### 7. Iteration: Context Map
+* Modellierung aller im Code umgesetzten Value Objects werden zusätzlich dargestellt, um eine vollständige Abbildung der Umsetzung zu haben.
+* Das Kalendereintrag Aggregat wurde visuell aus dem Aggregat Kalender ausgelagert. Die Zugehörigkeit zum Kalender Aggregat wird weiterhin durch die unidirektionale Beziehung dargestellt.
+* Die Überlappung des Trackers mit der _Draußen Ortung_ wurde entsprechend gekennzeichnet.
 ## 01.02.2019
 ### 1. Iteration UI
 * Um eine Kopplung zwischen den MS zu vermeiden, würden wir eine an DUC und Headful angelehnte Lösung anstreben. 
@@ -111,3 +116,13 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 * Aggregat: Bezugsperson
 * Entity: Hauptverantwortlicher
 * Value Object: Einwilligung
+* Mögliche Überlappungen:
+    * Bezugsperson (überlappt mit _Behebung einer Notlage_), wir sehen uns dabei als Customer/Supplier oder Confirmist.
+    * Positionsdaten (überlappt mit _Ungewöhnliche Routen draußen_ oder “Draußen-Ortung”), wir sehen uns dabei als Seperate Ways oder Confirmist 
+    * Ereignisprotokoll/-Historie (überlappt mit _Behebung einer Notlage_ oder “Ungewöhnliches Verhalten”), wir sehen und dabei als Seperate Ways oder Confirmist 
+    * Kalendereintrag (überlappt mit _Ungewöhnliche Routen draußen_), wir sehen uns dabei als Customer/Supplier oder Confirmist
+    * Fähigkeiten (überlappt mit _Ungewöhnliche Routen draußen_, _Behebung einer Notlage_), wir sehen uns dabei als Customer/Supplier oder Confirmist 
+
+
+
+
