@@ -1,4 +1,4 @@
-In diesem Artefakt werden alle wichtigen Begriffe der Fachsprache, die diesen Microservice betreffen, festgehalten und klar definiert.
+In diesem Artefakt werden alle wichtigen Begriffe der Fachsprache, die diesen Microservice betreffen, festgehalten und klar definiert. Dabei werden Begriffe, die bereits im Lastenheft der GPS-Schuhsohle definiert werden, als bekannt vorausgesetzt und daher an dieser Stelle nicht erneut aufgeführt.
 
 | Begriff| Erklärung                       | Quelle                     | Kommentar             |
 |--------|---------------------------------|----------------------------|-----------------------|
