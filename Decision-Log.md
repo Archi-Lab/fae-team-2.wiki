@@ -29,6 +29,7 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 ### 6. Iteration: Context Map
 * Darstellungsanpassung des Kalendereintrag Aggregats zu einer einzelnen Entität innerhalb des Kalender Aggregats. Dies hat den Grund darin, dass der Kalendereintrag von außen nur über den Kalender zugreifbar ist.
 * Im Workshop wurde aufgezeigt, dass das Ereignisprotokoll keinen ausreichend wichtigen Usecase hat, um sie zu behalten. Wurde daher aus der Context Map entfernt.
+* Ein Tracker Value Object für die Zuordnung von DVPs zu Trackern wurde hinzugefügt.
 ## 07.12.2018
 ### 2. Iteration: REST API 
 * Angepasst auf der Basis der Entscheidung, den Kalender in einem eigenen Microservice zu aggregieren, musste die REST API des Microservice DVP ebenfalls angepasst werden. 
