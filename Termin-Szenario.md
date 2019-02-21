@@ -1,4 +1,18 @@
-### Szenario Clientsicht (Hypermedia)
+# Szenario Clientsicht (Hypermedia)
+
+Das folgende Szenario sollte mit der REST-API umgesetzt werden:
+* Eine Bezugsperson (BP) für eine DVP weiß, dass diese morgen früh zum Arzt gehen muss. Weil die DVP diesen Arzt noch nicht kennt, wird sie die DVP dorthin begleiten.
+* Um Warnungen zu vermeiden, legt sie im Web-Interface des Systems einen Kalendereintrag (für den Folgetag 8:00 – 12:00)
+für die DVP an. Sie gibt zusätzlich den Namen und die Adresse des Arztes an.
+* Am Folgetag kann die BP die DVP zu ihrem Arzttermin begleiten. Es werden keine Warnungen über Notlagen vom System „Ungewöhnliche Orte“ ausgegeben. 
+
+## Version 2 (aktueller Stand)
+
+_TODO: Aktueller Stand_
+
+## Version 1
+
+_TODO: Beschreibungstext_
 
 ![Szenario mit Hypermedia](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/termin-szenario-client.png)
 
