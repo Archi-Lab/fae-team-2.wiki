@@ -1,3 +1,4 @@
+Im Folgenden werden Fragen aufgeführt, die während des Workshops mit den Studierenden der sozialen Arbeit und während der generellen Erkundung der Domäne aufgekommen sind.
 ## Verwendung des Systems
 * Wer betreibt das System?
 * Wer ist für das Anlegen neuer Benutzer verantwortlich?
