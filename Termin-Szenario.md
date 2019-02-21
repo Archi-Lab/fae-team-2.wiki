@@ -8,7 +8,14 @@ für die DVP an. Sie gibt zusätzlich den Namen und die Adresse des Arztes an.
 
 ## Version 2 (aktueller Stand)
 
-_TODO: Aktueller Stand_
+### Voraussetzungen
+* Die betreffende DVP existiert bereits.
+* Die Bezugsperson, die den Termin erstellen möchte existiert bereits und hat die Berechtigung, die DVP zu verwalten.
+* Der Kalender _Arzttermine_ ist für die DVP bereits angelegt.
+
+### Ablauf
+* Die Verwaltung der DVP müsste 
+* Der Kalendereintrag muss erstellt. Die Bezugsperson müsste also den Kalender der DVP öffnen (GET /k/{k-id}
 
 ## Version 1
 
