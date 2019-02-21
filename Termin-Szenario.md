@@ -23,7 +23,7 @@ für die DVP an. Sie gibt zusätzlich den Namen und die Adresse des Arztes an.
 
 _TODO: Beschreibungstext_
 
-![Szenario mit Hypermedia](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/Szenario-Termin_anlegen_mit_Ort_(REST)_v2.png)
+![Szenario mit Hypermedia](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/termin-szenario-client.png)
 
 |Ressource |Effekt |
 |-|-|
