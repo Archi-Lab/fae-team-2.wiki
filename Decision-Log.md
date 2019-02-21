@@ -16,14 +16,16 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 * Hintergrund ist die fehlende Notwendigkeit und der hohe Aufwand bei der Implementierung
 * AsI: Rest Schnittstelle soll ermöglichen, eine Verknüpfung zu DVPs herzustellen, um eine Beziehung zwischen DVP und AsI darzustellen.
 ## 18.01.2019
+### Monolith vs Microservices: Fragestellung zum Vortrag (Nockemann) _TODO - Begründungslink_
 * Wir sind der Meinung, dass sich Microservices für das Hochschulmodul besser eignen.
-* Dies ist eine strategische Entscheidung, da kein einzelnes Team entscheiden kann einen Monolithen zu bauen.
+* Wir sind der Meinung, dass dies ist eine strategische Entscheidung ist. 
 ## 11.01.2019
 ### 0. Iteration UI
 * Wir haben uns dafür entschieden, als UI-Paradigma auf SPA (Single Page Application) Components zurückzugreifen. Diese bieten eine Vielfalt von Integrationsmöglichkeiten und eignen sich gut für Frontends mit hoher Interaktivität. 
 * Die vorgestellten Komponenten sind als ein Vorschlag für ein zukünftiges UI Konzept zu verstehen.
 ### 1. Iteration Eventing
 * Beim Eventing werden nun die expliziten Objekte verschickt. Es liegt nun am Consumer, diese nach Bedarf aufzulösen.
+* Für das Eventing werden nun die durch das [REWE-Digital Beispiel](https://github.com/rewe-digital/integration-patterns) gegebenen Producer- und Consumer-Klassen verwendet
 ### Sonstiges
 * IDs sind nun UUIDs
 * JSON Objekte der Producer sind nun im jeweiligen Repository unter _Events_ einsehbar.
@@ -37,6 +39,9 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 * Im Workshop wurde aufgezeigt, dass das Ereignisprotokoll keinen ausreichend wichtigen Usecase hat, um sie zu behalten. Wurde daher aus der Context Map entfernt.
 * Ein Tracker Value Object für die Zuordnung von DVPs zu Trackern wurde hinzugefügt.
     * Tracker (überlappt mit _Draußen Ortung_), wir sehen uns dabei als Customer 
+### Use Cases
+* _Ereignisprotokoll einsehen_ entfernt
+* _Bewegungsprofil einsehen_ entfernt
 ## 07.12.2018
 ### 2. Iteration: REST API 
 * Angepasst auf der Basis der Entscheidung, den Kalender in einem eigenen Microservice zu aggregieren, musste die REST API des Microservice DVP ebenfalls angepasst werden. 
@@ -62,16 +67,16 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 * Das Aggregat Kalendereintrag:
     * hat _Ort_, _Datum_ und _Titel_ als Value Objects
 ## 30.11.2018
-### Kalender
-* Problemstellung: Es soll verhindert werden, dass der gesamte Kalender mit all seinen Einträgen verschickt werden muss. Dafür haben wir zwei Lösungen in Betracht gezogen:
-    * Eine Projection, die den Kalender beim Zugriff auf die DVP zugänglich macht.
-    * Eine eigene Entität für Kalender und Kalendereinträge einpflegen.
-* Es wird ein Kalender Value Objekt erstellt, dass die Kalendereinträge verwaltet
-* Wir würden die Wahl in der Veranstaltung nochmal zur Diskussion stellen.
 ### Klassifizierung der Subdomäne
 * Entsprechend dem Vortrag Ansgar Brauners sehen wir die Subdomäne _Dementiell Veränderter_ zwischen generic und supportive domain.
 ### 4. Iteration: Contextmap
 * Die Kalendereinträge sind nun nicht mehr ein Ansammlung von value objects der DVP, sondern gehören nun zu einem neuen value object "Kalender"
+#### Kalender
+* Problemstellung: Es soll verhindert werden, dass der gesamte Kalender mit all seinen Einträgen verschickt werden muss. Dafür haben wir zwei Lösungen in Betracht gezogen:
+    * Eine Projection, die den Kalender beim Zugriff auf die DVP zugänglich macht.
+    * Eine eigene Entität für Kalender und Kalendereinträge einpflegen.
+* Es wird ein Kalender Value Objekt erstellt, das die Kalendereinträge verwaltet
+* Wir würden die Wahl in der Veranstaltung nochmal zur Diskussion stellen.
 ## 16.11.2018
 ### Use Cases
 * _Ereignisprotokoll einsehen_ hinzugefügt
