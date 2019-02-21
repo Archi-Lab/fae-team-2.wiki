@@ -1,8 +1,8 @@
 _**TODO: **_
 * _**Nochmal inhaltlich reviewen**_
-* _**Kann man die eingebundenen Grafiken ggf. rausnehmen? **_
+* _**Kann man die eingebundenen Grafiken ggf. rausnehmen?**_
 * _**Kann man die Tradeoffs irgendwo schön noch erklären? (wie wichtig ist UX in dem projekt vs Skalierbarkeit und damit zusammenhängende Architekturkonsequenzen, etc. )**_
-* _**Kommunikationsmethoden sollten etwas mehr "fleshed out" sein. Die Stichpunkte da erklären noch nicht genug. **_
+* _**Kommunikationsmethoden sollten etwas mehr "fleshed out" sein. Die Stichpunkte da erklären noch nicht genug.**_
 
 ## Wieso Micro Frontends?
 Gleiche Gründe wie bei der Entscheidung für Microservice gegenüber Monolithen:
