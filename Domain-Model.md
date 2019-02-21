@@ -1,5 +1,5 @@
 # Version 8 (aktueller Stand)
-![subdomain_v08](https://github.com/Archi-Lab/fae-team-2/wiki/ressources/Subdomains_v08.png)
+![subdomain_v08](https://github.com/Archi-Lab/fae-team-2/wiki/ressources/Subdomains_v08_Detail.png)
 
 # Version 7
 ![subdomain_v07](https://i.imgur.com/1NYpujc.png)
