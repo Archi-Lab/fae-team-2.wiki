@@ -22,9 +22,13 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 * IDs sind nun UUIDs
 * JSON Objekte der Producer sind nun im jeweiligen Repository unter _Events_ einsehbar.
 ## 21.12.2018
-* Im Workshop wurde aufgezeigt, dass die Ereignishistorie keinen ausreichend wichtigen Usecase hat, um sie zu behalten.
+### 0. Iteration Containerisierung
 * Als zu verwendende DB-Technologie haben wir uns für Postgres entschieden. Die Postgres-DBs werden dabei in eigenen Containern deployed.
-* Eventing beim Microservice Kalender:  Wir veröffentlichen den gesamten Kalender einer Person als Topic, nicht nur Ausschnitte aus diesem oder einzelne Kalendereinträge. Wir gehen nämlich davon aus, dass der Kalender selbst in Extremfällen nicht so groß wird, dass das Probleme darstellt. 
+### 0. Iteration Eventing
+* Eventing Modellierung beim Microservice Kalender:  Wir veröffentlichen den gesamten Kalender einer Person als Topic, nicht nur Ausschnitte aus diesem oder einzelne Kalendereinträge. Wir gehen nämlich davon aus, dass der Kalender selbst in Extremfällen nicht so groß wird, dass das Probleme darstellt. 
+### 6. Iteration: Context Map
+* Darstellungsanpassung des Kalendereintrag Aggregats zu einer einzelnen Entität innerhalb des Kalender Aggregats. Dies hat den Grund darin, dass der Kalendereintrag von außen nur über den Kalender zugreifbar ist.
+* Im Workshop wurde aufgezeigt, dass das Ereignisprotokoll keinen ausreichend wichtigen Usecase hat, um sie zu behalten. Wurde daher aus der Context Map entfernt.
 ## 07.12.2018
 ### 2. Iteration: REST API 
 * Angepasst auf der Basis der Entscheidung, den Kalender in einem eigenen Microservice zu aggregieren, musste die REST API des Microservice DVP ebenfalls angepasst werden. 
