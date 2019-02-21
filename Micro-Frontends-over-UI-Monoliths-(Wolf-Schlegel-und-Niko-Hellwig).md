@@ -16,16 +16,14 @@ Gleiche Gründe wie bei der Entscheidung für Microservice gegenüber Monolithen
 <img src="https://github.com/Archi-Lab/fae-team-2/wiki/ressources/headfull_ms.png" alt="headful microservices"  width="35%">
 
 Der Klärungsbedarf sinkt gegenüber einer _headless_ Lösung, wo ein einzelnes UI Team Inhalte abstimmen und umsetzen muss. Dieses Team kann sich als Flaschenhals entpuppen.
-
-Weniger eng gekoppelte Teams --> weniger Abhängigkeiten dazwischen
-
-Diese Schlussfolgerung gilt auch für UI!
+Die Schlussfolgerung weniger eng gekoppelte Teams bedeuten weniger Abhängigkeiten gilt also auch für UI!
 
 Bezüglich Technologieabhängigkeit zwischen den Teams, muss Folgendes bedacht werden: Ein gemeinsames UI setzt zumindest auf dem Basislevel eine gemeinsame Technologiewahl voraus.
 
-## API vs BFF (_Backends for Frontends_)
-Nichts ist in unserem Kontext stabiler als die Fachlichkeit. Dies bedeutet besondere Wichtigkeit für eine Service API.
+Es stellt sich bei UI die Frage:** User experience** vs **time to market**?
 
+## API vs BFF (_Backends for Frontends_)
+Die Service API bildet die Fachlichkeit ab, also unsere Domäne und ist in dem Sinne das stabilste was man hat. Bildet man die nicht richtig ab, findet man neue fachliche Konzepte, was sehr wichtig ist!
 Eine ähnliche Aussage wie die von Herrn Drotbohm: Man möchte keine Backend-Applikation für eine bestimmte Form des Frontends schreiben.
 
 Es gibt drei allgemein akzeptierte Methoden zur Kommunikation zwischen Frontend und Backend MS:
@@ -47,12 +45,14 @@ Es gibt drei allgemein akzeptierte Methoden zur Kommunikation zwischen Frontend 
 * Re-use versus Decomposition
    * Je fachspezifischer eine Komponente wird, desto schwieriger wird eine Wiederverwendbarkeit
    * Nicht komplizierter machen, als es nötig ist.
-   * Wiederverwendbarkeit nur wenn folgende Bedinungen erfüllt sind: 
-        * Same Bounded Context
-        * Same Users and Needs? 
-        * Cost of Recreating ist größer als Cost of Coupling
-   * Wiederverwendung Kann Technologieabhängigkeiten mit sich bringen
+   * Entscheidungshilfen für, oder gegen Wiederverwendbarkeit: 
+        * Der selbe Bounded Context? Ja, dann Re-use
+        * Die selben Users and Needs? Ja, dann Re-use
+        * Kosten der Kopplung? Abwägen wie viel technische Abhängigkeit noch gut für das Unternehmen ist?
+   * Reuse versichert Konsistenz (mit dem Preis der Kopplung)
+   * Funktionale Dekomposition ermöglicht Autonomie
 
-<img src="https://github.com/Archi-Lab/fae-team-2/wiki/ressources/ui-reuse-decomposition.png" alt="ui-reuse"  width="70%">
- 
-![ui comparison](https://github.com/Archi-Lab/fae-team-2/wiki/ressources/ui_comparison.png)
+## Weitere Hinweise
+   * Immer auf den Unternehmenswert achten
+   * Auf die _Microservice Envy_ achten: Braucht das Unternehmen Microservices?
+   * Immer der Domäne folgen
