@@ -10,12 +10,17 @@ für die DVP an. Sie gibt zusätzlich den Namen und die Adresse des Arztes an.
 
 ### Voraussetzungen
 * Die betreffende DVP existiert bereits.
-* Die Bezugsperson, die den Termin erstellen möchte existiert bereits und hat die Berechtigung, die DVP zu verwalten.
+* Die AsI, die den Termin erstellen möchte existiert bereits und hat die Berechtigung, die DVP zu verwalten.
 * Der Kalender _Arzttermine_ ist für die DVP bereits angelegt.
+* Die AsI hat in Übersicht die betreffende DVP ausgewählt
 
 ### Ablauf
-* Die Verwaltung der DVP müsste 
-* Der Kalendereintrag muss erstellt. Die Bezugsperson müsste also den Kalender der DVP öffnen (GET /k/{k-id}
+
+| Schritt               | REST-Call             | Beschreibung                              |
+| --------------------- | --------------------- | ----------------------------------------- |
+| Öffne Kalender        | GET /k?dvpid={dvp-id} | Die Kalenderübersicht der DVP öffnen.     |
+| Wähle _"Arzttermine"_ | GET /k/{k-id}         | Den _"Arzttermin"_-Kalender auswählen .   |
+| Erstelle Arzttermin   | POST /k/{k-id}/ke     | Den Termin mit seinen Attributen anlegen. |
 
 ![szenario_v2](https://github.com/Archi-Lab/fae-team-2/wiki/ressources/termin-szenario-v2.png)
 
