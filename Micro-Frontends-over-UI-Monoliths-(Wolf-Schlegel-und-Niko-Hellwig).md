@@ -20,7 +20,7 @@ Die Schlussfolgerung weniger eng gekoppelte Teams bedeuten weniger Abhängigkeit
 
 Bezüglich Technologieabhängigkeit zwischen den Teams, muss Folgendes bedacht werden: Ein gemeinsames UI setzt zumindest auf dem Basislevel eine gemeinsame Technologiewahl voraus.
 
-Es stellt sich bei UI die Frage:** User experience** vs **time to market**?
+Es stellt sich bei UI die Frage: **User experience** vs **time to market**?
 
 ## API vs BFF (_Backends for Frontends_)
 Die Service API bildet die Fachlichkeit ab, also unsere Domäne und ist in dem Sinne das stabilste was man hat. Bildet man die nicht richtig ab, findet man neue fachliche Konzepte, was sehr wichtig ist!
@@ -34,8 +34,6 @@ Es gibt drei allgemein akzeptierte Methoden zur Kommunikation zwischen Frontend 
    * Asynchron
 * Backends for Frontends Schicht
    * BFF dürfen keine Business Logik beinhalten --> Dienen nur der Zusammenführung von Komponenten
-
-<img src="https://github.com/Archi-Lab/fae-team-2/wiki/ressources/ui_backend_bff.png" alt="bff"  width="70%">
 
 ## Wiederverwendbare Komponenten
 * Decomposed UI
