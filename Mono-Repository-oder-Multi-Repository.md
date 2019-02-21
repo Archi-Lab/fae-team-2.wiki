@@ -10,7 +10,7 @@ Im Folgenden sind die Notizen aufgeführt, die im Vorfeld für die Gruppendiskus
 
 **Nachteile**
 * Bei steigender Menge an Microservices/Repositories unübersichtlich
-* Viele pulls über verschiedenste Repos (Lösungsansatz: Ein sogenanntes Metarepo, welches ein Einheitliches Repo für verschiedene Operationen simulert: [Tool für ein "Metarepo:"](https://github.com/mateodelnorte/meta))
+* Viele pulls über verschiedenste Repos (Lösungsansatz: Ein sogenanntes Metarepo, welches ein Einheitliches Repo für verschiedene Operationen simulert: [Tool für ein "Metarepo"](https://github.com/mateodelnorte/meta))
 - _Abstracts the knowledge of the platform_: Da jedes Team nur für einen Service verantworlich ist, kann die Integration zum Problem werden und die Kenntnisse der Plattform insgesamt abnehmen.
 - Sharing of common Codes: Es ist über verschiedene Repos schwerer gemeinsamen Code zu Teilen. (Es erfordert gewissen Aufwand dies möglich zu machen)
 
