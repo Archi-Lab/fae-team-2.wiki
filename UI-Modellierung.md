@@ -1,4 +1,6 @@
-# 1.Iteration
+# Version 2
+
+[Getroffene Entscheidungen](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log#1-iteration-ui)
 
 Das UI-Konzept wurde im Hinblick auf _Dynamic UI Composition_ (DUC) überarbeitet. Generell wird dieses Konzept als sinnvoll für die Umsetzung in allen Domänen betrachtet. Dies hat den Ursprung in den Überlappungen zwischen den Microservices. Beispielsweise bei der Bezugsperson, die prinzipiell einheitliche Informationen der Subdomänen DVP, Ungewöhnliche Route draußen, Behebung einer Notlage und unter Umständen auch ungewöhnliches Verhalten erhalten kann.
 Generell sehen wir hier parallelen zu dem Konzept der Headful Microservices.
@@ -16,9 +18,9 @@ Fragmente:
 * AsI Anlegen/Bearbeiten Formular
 * Kalender
 
-# 0.Iteration
+# Version 1
 
-Wir haben uns dafür entschieden, als UI-Paradigma auf SPA (Single Page Application) Components zurückzugreifen. Diese bieten eine Vielfalt von Integrationsmöglichkeiten und eignen sich gut für Frontends mit hoher Interaktivität. 
+[Getroffene Entscheidungen](https://github.com/Archi-Lab/fae-team-2/wiki/Decision-Log#0-iteration-ui)
 
 Die einzelnen SPA Components werden im folgenden inhaltlich illustriert. Dabei haben wir auf ein komplett style-neutrales Vorgehen Wert gelegt, da das etwaige Styling nicht von einzelnen Teams entschieden werden kann, sondern durch einen Produktweiten StyleGuide gesteuert werden würde.
 
