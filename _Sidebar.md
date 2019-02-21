@@ -21,7 +21,7 @@ Burghof)](https://github.com/Archi-Lab/fae-team-2/wiki/Container-&-Execution-Env
     4. [Eventing mit Kafka (Sebastian Gauder)](https://github.com/Archi-Lab/fae-team-2/wiki/Eventing-mit-Kafka-(Sebastian-Gauder))
     5. [Workshop mit Studenten der sozialen Arbeit](https://github.com/Archi-Lab/fae-team-2/wiki/workshop-soziale-arbeit)
     6. [Micro Frontends (Wolf Schlegel, Niko Hellwig)](https://github.com/Archi-Lab/fae-team-2/wiki/Micro-Frontends-over-UI-Monoliths-(Wolf-Schlegel-und-Niko-Hellwig))
-    7. [Monolith vs Microservice](https://github.com/Archi-Lab/fae-team-2/wiki/Monolith-vs-Microservice)
+    7. [Monolith vs Microservice (Christian Nockemann)](https://github.com/Archi-Lab/fae-team-2/wiki/Monolith-vs-Microservice-(Christian-Nockemann))
     8. [Resilience, Monitoring, Logging and Disaster Recovery Strategies (Marion Bruns, Komal Ahluwalla)](https://github.com/Archi-Lab/fae-team-2/wiki/Resilience,-Monitoring,-Logging-and-Disaster-Recovery-Strategies-(Marion-Bruns,-Komal-Ahluwalla))
     9. [Challenges in the Field of Dynamic UI Composition for Microservices (Christian Fröhlingsdorf)](https://github.com/Archi-Lab/fae-team-2/wiki/Challenges-in-the-Field-of-Dynamic-UI-Composition-for-Microservices-(Christian-Fr%C3%B6hlingsdorf))
     10. [8 things a developer should know about microservices (Wolf Schlegel, Laura Ionescu, Felix Hammerl)](https://github.com/Archi-Lab/fae-team-2/wiki/8-things-a-developer-should-know-about-microservices-(Wolf-Schlegel,-Laura-Ionescu,-Felix-Hammerl))
