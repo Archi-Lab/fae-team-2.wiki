@@ -17,13 +17,13 @@ für die DVP an. Sie gibt zusätzlich den Namen und die Adresse des Arztes an.
 * Die Verwaltung der DVP müsste 
 * Der Kalendereintrag muss erstellt. Die Bezugsperson müsste also den Kalender der DVP öffnen (GET /k/{k-id}
 
-![szenario_v2](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/ressources/termin-szenario-v2.png)
+![szenario_v2](https://github.com/Archi-Lab/fae-team-2/wiki/ressources/termin-szenario-v2.png)
 
 ## Version 1
 
 _TODO: Beschreibungstext_
 
-![Szenario mit Hypermedia](https://github.com/Archi-Lab/fae-team-2/wiki/resources/termin-szenario-client.png)
+![Szenario mit Hypermedia](https://github.com/Archi-Lab/fae-team-2-dementiell-veraenderte-person/wiki/resources/termin-szenario-client.png)
 
 |Ressource |Effekt |
 |-|-|
