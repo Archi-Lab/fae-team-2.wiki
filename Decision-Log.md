@@ -15,6 +15,7 @@ In diesem Log werden wöchentlich die Gründe für die Architekturentscheidungen
 * Rest weitestgehend reduziert auf Level 2 mit Links auf einzelne Ressourcen
 * Hintergrund ist die fehlende Notwendigkeit und der hohe Aufwand bei der Implementierung
 * AsI: Rest Schnittstelle soll ermöglichen, eine Verknüpfung zu DVPs herzustellen, um eine Beziehung zwischen DVP und AsI darzustellen.
+* Kalender: Es können nicht _alle_ Kalender abgerufen werden. /k gibt eine _notfound_ response zurück. Es muss eine Kalender-Id mit angegeben werden (/k/{k-id}) um einen bestimmten Kalender zu bekommen. Die Alternative ist alle Kalender einer bestimmten DVP zu erhalten (/k?dvpid={dvp-id}).
 ## 18.01.2019
 ### Monolith vs Microservices: Fragestellung zum Vortrag (Nockemann) _TODO - Begründungslink_
 * Wir sind der Meinung, dass sich Microservices für das Hochschulmodul besser eignen.
