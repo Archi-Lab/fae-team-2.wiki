@@ -1,4 +1,4 @@
-_**TODO: **_
+_**TODO:**_
 * _**Nochmal inhaltlich reviewen**_
 * _**Kann man die eingebundenen Grafiken ggf. rausnehmen?**_
 * _**Kann man die Tradeoffs irgendwo schön noch erklären? (wie wichtig ist UX in dem projekt vs Skalierbarkeit und damit zusammenhängende Architekturkonsequenzen, etc. )**_
