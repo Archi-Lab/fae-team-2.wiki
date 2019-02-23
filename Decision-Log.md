@@ -8,7 +8,7 @@ _Anmerkung: In den Fällen wo detaillierte Begründungen zu den hier dargelegten
 * Das Kalendereintrag Aggregat wurde visuell aus dem Aggregat Kalender ausgelagert. Die Zugehörigkeit zum Kalender Aggregat wird weiterhin durch die unidirektionale Beziehung dargestellt.
 * Die Überlappung des Trackers mit der _Draußen Ortung_ wurde entsprechend gekennzeichnet.
 ## 01.02.2019
-### [1. Iteration UI](https://github.com/Archi-Lab/fae-team-2/wiki/UI-Modellierung)
+### [1. Iteration UI](https://github.com/Archi-Lab/fae-team-2/wiki/UI-Modellierung#version-2)
 * Um eine Kopplung zwischen den MS zu vermeiden, würden wir eine an DUC und Headful angelehnte Lösung anstreben. 
    * Jeder Microservice müsste hierzu eigene UI Fragmente bereitstellen
    * Es soll eine Komposition dieser Elemente stattfinden
@@ -25,7 +25,7 @@ _Anmerkung: In den Fällen wo detaillierte Begründungen zu den hier dargelegten
 * Wir sind der Meinung, dass dies ist eine strategische Entscheidung ist.
 * Eine detaillierte Erläuterung unseres Standpunktes findet sich [hier](https://github.com/Archi-Lab/fae-team-2/wiki/Monolith-vs-Microservice-(Christian-Nockemann)). 
 ## 11.01.2019
-### 0. Iteration [UI](https://github.com/Archi-Lab/fae-team-2/wiki/UI-Modellierung)
+### [0. Iteration UI](https://github.com/Archi-Lab/fae-team-2/wiki/UI-Modellierung#version-1)
 * Wir haben uns dafür entschieden, als UI-Paradigma auf SPA (Single Page Application) Components zurückzugreifen. Diese bieten eine Vielfalt von Integrationsmöglichkeiten und eignen sich gut für Frontends mit hoher Interaktivität. 
 * Die vorgestellten Komponenten sind als ein Vorschlag für ein zukünftiges UI Konzept zu verstehen.
 ### 1. Iteration Eventing
