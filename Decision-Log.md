@@ -35,7 +35,7 @@ _Anmerkung: In den Fällen wo detaillierte Begründungen zu den hier dargelegten
 * IDs sind nun UUIDs
 * JSON Objekte der Producer sind nun im jeweiligen Repository unter _Events_ einsehbar.
 ## 21.12.2018
-### 0. Iteration [Containerisierung](https://github.com/Archi-Lab/fae-team-2/wiki/Containeraufteilung)
+### [0. Iteration Containerisierung](https://github.com/Archi-Lab/fae-team-2/wiki/Containeraufteilung)
 * Als zu verwendende DB-Technologie haben wir uns für Postgres entschieden. Die Postgres-DBs werden dabei in eigenen Containern deployed.
 ### 0. Iteration Eventing
 * [Eventing Modellierung beim Microservice Kalender](https://github.com/Archi-Lab/fae-team-2-kalendar/wiki/Events):  Wir veröffentlichen den gesamten Kalender einer Person als Topic, nicht nur Ausschnitte aus diesem oder einzelne Kalendereinträge. Wir gehen nämlich davon aus, dass der Kalender selbst in Extremfällen nicht so groß wird, dass das Probleme darstellt. 
