@@ -73,7 +73,7 @@ _Anmerkung: In den Fällen wo detaillierte Begründungen zu den hier dargelegten
     * hat _Ort_, _Datum_ und _Titel_ als Value Objects
 ## 30.11.2018
 ### Klassifizierung der Subdomäne
-* Entsprechend dem [Vortrag Ansgar Brauners](https://github.com/Archi-Lab/fae-team-2/wiki/UI-Modellierung#version-1) sehen wir die Subdomäne _Dementiell Veränderter_ zwischen generic und supportive domain.
+* Entsprechend dem [Vortrag Ansgar Brauners](https://github.com/Archi-Lab/fae-team-2/wiki/How-to-Scale-Monoliths-(Ansgar-Brauner)#strategic-domain-driven-design) sehen wir die Subdomäne _Dementiell Veränderter_ zwischen generic und supportive domain.
 ### [4. Iteration: Context Map](https://github.com/Archi-Lab/fae-team-2/wiki/Domain-Model#version-5)
 * Die Kalendereinträge sind nun nicht mehr ein Ansammlung von value objects der DVP, sondern gehören nun zu einem neuen value object "Kalender"
 #### Kalender
