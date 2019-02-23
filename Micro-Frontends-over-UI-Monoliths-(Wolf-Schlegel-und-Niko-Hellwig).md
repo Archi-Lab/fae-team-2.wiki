@@ -1,9 +1,3 @@
-_**TODO:**_
-* _**Nochmal inhaltlich reviewen**_
-* _**Kann man die eingebundenen Grafiken ggf. rausnehmen?**_
-* _**Kann man die Tradeoffs irgendwo schön noch erklären? (wie wichtig ist UX in dem projekt vs Skalierbarkeit und damit zusammenhängende Architekturkonsequenzen, etc. )**_
-* _**Kommunikationsmethoden sollten etwas mehr "fleshed out" sein. Die Stichpunkte da erklären noch nicht genug.**_
-
 ## Wieso Micro Frontends?
 Gleiche Gründe wie bei der Entscheidung für Microservice gegenüber Monolithen:
 * Teamgröße
@@ -15,18 +9,24 @@ Gleiche Gründe wie bei der Entscheidung für Microservice gegenüber Monolithen
 
 <img src="https://github.com/Archi-Lab/fae-team-2/wiki/ressources/headfull_ms.png" alt="headful microservices"  width="35%">
 
+Wie durch die obige Grafik verdeutlicht, verfügt ein _Headful_ Microservice über einen eigenen "UI-Kopf". Dies bringt einige Implikationen mit sich:
+
 Der Klärungsbedarf sinkt gegenüber einer _headless_ Lösung, wo ein einzelnes UI Team Inhalte abstimmen und umsetzen muss. Dieses Team kann sich als Flaschenhals entpuppen.
 Die Schlussfolgerung weniger eng gekoppelte Teams bedeuten weniger Abhängigkeiten gilt also auch für UI!
 
 Bezüglich Technologieabhängigkeit zwischen den Teams, muss Folgendes bedacht werden: Ein gemeinsames UI setzt zumindest auf dem Basislevel eine gemeinsame Technologiewahl voraus.
 
-Es stellt sich bei UI die Frage: **User experience** vs **time to market**?
+Zentral ist aus unserer Sicht, dass hier ein Trade-Off aufkommt: **User experience** vs **time to market**
 
-## API vs BFF (_Backends for Frontends_)
-Die Service API bildet die Fachlichkeit ab, also unsere Domäne und ist in dem Sinne das stabilste was man hat. Bildet man die nicht richtig ab, findet man neue fachliche Konzepte, was sehr wichtig ist!
+Ein koherente User Experience lässt sich leichter in einer _headless_ Lösung realisieren, da hier ein UX-Expertenteam eine microservice-übergreifende Gesamtvision realisieren kann. Die time to market hingegen wird verbessert, wenn man eine _headful_ Lösung einsetzt. 
+
+
+## Kommunikation zwischen Frontend und Backend
+Die Service API bildet die Fachlichkeit ab und ist daher vergleichsweise stabil, wenn man die Häufigkeit betrachtet mit der Änderungen auftreten. 
+
 Eine ähnliche Aussage wie die von Herrn Drotbohm: Man möchte keine Backend-Applikation für eine bestimmte Form des Frontends schreiben.
 
-Es gibt drei allgemein akzeptierte Methoden zur Kommunikation zwischen Frontend und Backend MS:
+Uns wurden einiger Vor- und Nachteile dreier oft genutzten Methoden zur Kommunikation zwischen Frontend und Backend für Micoservices vorgestellt:
 * Frontends to Backends
    * Mehr Datenverkehr, da Internet verwendet wird 
 * Backend direct
