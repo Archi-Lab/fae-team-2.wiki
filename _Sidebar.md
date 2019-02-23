@@ -5,7 +5,7 @@
     3. [Domain Model](https://github.com/Archi-Lab/fae-team-2/wiki/Domain-Model)
     4. [Ubiquitious Language](https://github.com/Archi-Lab/fae-team-2/wiki/Ubiquitous-Language)
     5. [Termin Szenario](https://github.com/Archi-Lab/fae-team-2/wiki/Termin-Szenario)
-    6. [Mono- oder Multirepo?](https://github.com/Archi-Lab/fae-team-2/wiki/Mono-Repository-oder-Multi-Repository)
+    6. [Mono- oder Multirepository](https://github.com/Archi-Lab/fae-team-2/wiki/Mono-Repository-oder-Multi-Repository)
     7. [Containeraufteilung](https://github.com/Archi-Lab/fae-team-2/wiki/Containeraufteilung)
     8. [UI Konzept](https://github.com/Archi-Lab/fae-team-2/wiki/UI-Modellierung)
     9. [Fragen an die AOK](https://github.com/Archi-Lab/fae-team-2/wiki/Fragen-an-die-AOK)
